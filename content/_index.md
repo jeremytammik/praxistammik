@@ -22,7 +22,7 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 
 [Mehr über Psychotherapie](psychotherapie-bonn.html)
 
-![](IMG_8173.jpeg)
+![](praxis.jpg)
 
 # Unsere Angebote
 
