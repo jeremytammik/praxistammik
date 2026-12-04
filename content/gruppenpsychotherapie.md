@@ -4,7 +4,7 @@ description: "Gruppenpsychotherapie für Erwachsene in Bonn: Die Praxis Tammik p
 source: "gruppenpsychotherapie.html"
 ---
 
-# Gruppen therapie
+# Gruppentherapie
 
 **Gruppenangebote für Erwachsene**
 
