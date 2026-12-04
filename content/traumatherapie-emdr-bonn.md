@@ -12,7 +12,7 @@ Belastende oder traumatische Erfahrungen können noch lange nachwirken und sich 
 
 In unserer Praxis bieten wir traumatherapeutisch orientierte Behandlung im Rahmen der Verhaltenstherapie an. Dabei setzen wir unter anderem EMDR ein.
 
-# Was ist emdr?
+# Was ist EMDR?
 
 **Belastende Erfahrungen verarbeiten**
 
