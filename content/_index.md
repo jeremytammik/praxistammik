@@ -4,7 +4,7 @@ description: ""
 source: "index.html"
 ---
 
-{{< page-intro >}}
+{{< content-section background="red" >}}
 
 # Psychotherapie in Bonn
 
@@ -16,6 +16,10 @@ Raum für Veränderung.
 
 Psychotherapie bedeutet für uns, gemeinsam zu verstehen, was Sie belastet, neue Perspektiven zu entwickeln und Schritt für Schritt wieder mehr Handlungsspielraum zu gewinnen.
 
+{{< /content-section >}}
+
+{{< content-section background="light" >}}
+
 ### Unsere Therapeutische Arbeit
 
 Wir behandeln unterschiedliche psychische Erkrankungen und Beschwerden. Dabei berücksichtigen wir neben den Symptomen auch persönliche Lebensumstände, Beziehungen und Erfahrungen.
@@ -26,7 +30,7 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 
 ![](praxis.jpg)
 
-{{< /page-intro >}}
+{{< /content-section >}}
 
 {{< offers-grid >}}
 
@@ -48,13 +52,17 @@ Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksich
 
 {{< /offers-grid >}}
 
+{{< content-section background="light" >}}
+
 # Unser therapeutischer Anspruch
 
 In unserer Praxis arbeiten zwei psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Gemeinsam ist uns eine wertschätzende, vertrauensvolle und fachlich fundierte psychotherapeutische Arbeit.
 
 Lina Tammik · Kristina Thieser
 
-{{< button-link href="team.html" >}}Unser Team Kennenlernen{{< /button-link >}}
+[Unser Team Kennenlernen](team.html)
+
+{{< /content-section >}}
 
 # **Kontakt &** **Terminvereinbarung**
 
