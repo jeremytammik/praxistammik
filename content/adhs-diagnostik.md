@@ -4,64 +4,6 @@ description: ""
 source: "adhs-diagnostik.html"
 ---
 
-[0](cart.html)
-
-[Zum Inhalt springen](adhs-diagnostik.html#page)
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-
-
 ## ADHS Diagnostik für erwachsene
 
 **Klarheit durch eine sorgfältige und differenzierte Diagnostik**
@@ -137,23 +79,3 @@ Wenn Sie sich für eine ADHS-Diagnostik interessieren, können Sie sich während
 **Telefon: 0228 9085705**
 
 [Kontakt & Anfrage](adhs-diagnostik.html)
-
-
-
-**PRAXIS TAMMIK**  
-Psychologische Psychotherapie in Bonn  
-Brüdergasse 2 · 53111 Bonn  
-0228 9085705  
-[Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
-
-**PRAXIS**  
-Über uns  
-Psychotherapie  
-Traumatherapie & EMDR  
-ADHS-Diagnostik  
-Gruppenangebote  
-Kontakt
-
-**RECHTLICHES**  
-Impressum  
-Datenschutz

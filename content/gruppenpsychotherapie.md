@@ -4,64 +4,6 @@ description: "Gruppenpsychotherapie für Erwachsene in Bonn: Die Praxis Tammik p
 source: "gruppenpsychotherapie.html"
 ---
 
-[0](cart.html)
-
-[Zum Inhalt springen](gruppenpsychotherapie.html#page)
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-
-
 # Gruppen therapie
 
 **Gruppenangebote für Erwachsene**
@@ -91,23 +33,3 @@ Sobald konkrete Gruppen geplant sind, finden Sie auf dieser Seite Informationen 
 Bei allgemeinen Fragen zu unserer Praxis erreichen Sie uns während der telefonischen Sprechzeit mittwochs von 10:10–11:50 Uhr.
 
 [Kontakt & Sprechzeit](gruppenpsychotherapie.html)
-
-
-
-**PRAXIS TAMMIK**  
-Psychologische Psychotherapie in Bonn  
-Brüdergasse 2 · 53111 Bonn  
-0228 9085705  
-[Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
-
-**PRAXIS**  
-Über uns  
-Psychotherapie  
-Traumatherapie & EMDR  
-ADHS-Diagnostik  
-Gruppenangebote  
-Kontakt
-
-**RECHTLICHES**  
-Impressum  
-Datenschutz

@@ -4,62 +4,6 @@ description: "Lernen Sie das Team der Praxis Tammik in Bonn kennen: drei Psychol
 source: "team.html"
 ---
 
-[0](cart.html)
-
-[Zum Inhalt springen](team.html#page)
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
 # Über uns
 
 Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
@@ -140,23 +84,3 @@ Wenn Sie eine Psychotherapie beginnen möchten oder Fragen zu unserem Angebot ha
 Wir klären gemeinsam, welches Angebot zu Ihrem Anliegen passt und informieren Sie über die nächsten Schritte.
 
 [Kontakt & Sprechzeiten](kontakt.html)
-
-
-
-**PRAXIS TAMMIK**  
-Psychologische Psychotherapie in Bonn  
-Brüdergasse 2 · 53111 Bonn  
-0228 9085705  
-[Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
-
-**PRAXIS**  
-Über uns  
-Psychotherapie  
-Traumatherapie & EMDR  
-ADHS-Diagnostik  
-Gruppenangebote  
-Kontakt
-
-**RECHTLICHES**  
-Impressum  
-Datenschutz

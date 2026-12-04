@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div>
+    <strong>PRAXIS TAMMIK</strong><br>
+    Psychologische Psychotherapie in Bonn<br>
+    Brüdergasse 2 · 53111 Bonn<br>
+    <a href="tel:+492289085705">0228 9085705</a><br>
+    <a href="mailto:Praxis.tammik@web.de">Praxis.tammik@web.de</a>
+  </div>
+  <nav aria-label="Praxis">
+    <strong>PRAXIS</strong>
+    <ul>
+      {{ range site.Menus.main }}
+        <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+      {{ end }}
+    </ul>
+  </nav>
+  <div><strong>RECHTLICHES</strong><br>Impressum<br>Datenschutz</div>
+</footer>

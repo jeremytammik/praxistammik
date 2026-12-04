@@ -4,64 +4,6 @@ description: "Psychotherapie und Verhaltenstherapie in Bonn für Erwachsene sowi
 source: "psychotherapie-bonn.html"
 ---
 
-[0](cart.html)
-
-[Zum Inhalt springen](psychotherapie-bonn.html#page)
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-
-
 # Psychotherapie in Bonn
 
 ### Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren
@@ -159,23 +101,3 @@ Telefon: 0228 9085705
 [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
 [Kontakt & Sprechzeit](psychotherapie-bonn.html)
-
-
-
-**PRAXIS TAMMIK**  
-Psychologische Psychotherapie in Bonn  
-Brüdergasse 2 · 53111 Bonn  
-0228 9085705  
-[Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
-
-**PRAXIS**  
-Über uns  
-Psychotherapie  
-Traumatherapie & EMDR  
-ADHS-Diagnostik  
-Gruppenangebote  
-Kontakt
-
-**RECHTLICHES**  
-Impressum  
-Datenschutz

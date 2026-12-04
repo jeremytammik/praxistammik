@@ -1,0 +1,121 @@
+@font-face {
+  font-family: "PraxisOpenSauce";
+  src: url("../fonts/OpenSauceOne-Regular.ttf") format("truetype");
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "PraxisOpenSauce";
+  src: url("../fonts/OpenSauceOne-Bold.ttf") format("truetype");
+  font-weight: bold;
+}
+
+:root {
+  --primary-bg: #f7f4f1;
+  --primary-text: #382e2c;
+  --secondary-text: #382e2c;
+  --link-color: #914b4c;
+}
+
+body {
+  font-family: "PraxisOpenSauce", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-bg: #f7f4f1;
+    --primary-text: #382e2c;
+    --secondary-text: #382e2c;
+    --link-color: #914b4c;
+  }
+
+  img {
+    opacity: 1;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  position: static;
+  display: inline-block;
+  padding: 1rem;
+}
+
+.site-header {
+  align-items: center;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+  padding: 1.5rem clamp(1rem, 5vw, 4rem);
+  background: #302a29;
+}
+
+.site-header a,
+.site-header a:visited {
+  color: #fff;
+}
+
+.site-header .site-name {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+}
+
+.site-header .menu ul {
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+
+.site-header .menu ul li {
+  margin: 0;
+}
+
+.page-content {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 3rem clamp(1rem, 5vw, 4rem) 5rem;
+}
+
+.page-content .post {
+  padding: 0;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+.page-content h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-top: 3rem;
+}
+
+.page-content h1:first-child,
+.page-content h2:first-child {
+  margin-top: 0;
+}
+
+.page-content img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-height: 36rem;
+  object-fit: contain;
+}
+
+.site-footer {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 3rem clamp(1rem, 5vw, 4rem);
+  background: #e9e3dd;
+  font-size: .9rem;
+}
+
+.site-footer nav ul {
+  flex-direction: column;
+}

@@ -4,64 +4,6 @@ description: "Traumatherapie und EMDR in Bonn im Rahmen ambulanter Verhaltensthe
 source: "traumatherapie-emdr-bonn.html"
 ---
 
-[0](cart.html)
-
-[Zum Inhalt springen](traumatherapie-emdr-bonn.html#page)
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Psychotherapie Tammik](index.html)
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-Menü öffnen
-Menü schließen
-
-[Home](index.html)
-
-[Über uns](team.html)
-
-[Psychotherapie](psychotherapie-bonn.html)
-
-[Traumatherapie & EMDR](traumatherapie-emdr-bonn.html)
-
-[Gruppentherapie](gruppenpsychotherapie.html)
-
-[ADHS Diagnostik](adhs-diagnostik.html)
-
-[Kontakt](kontakt.html)
-
-
-
 # Trauma- THERAPIE & EMDR
 
 Traumafolgen verstehen und belastende Erfahrungen verarbeiten
@@ -83,23 +25,3 @@ Bei EMDR wird die Erinnerung an belastende Erfahrungen gezielt in den therapeuti
 Ziel ist es, dass Erinnerungen weiterhin als Teil der eigenen Lebensgeschichte vorhanden sein können, dabei jedoch **weniger belastend erlebt werden**.
 
 **EMDR findet bei uns eingebettet in einen psychotherapeutischen Gesamtprozess statt.** Ob und zu welchem Zeitpunkt die Methode sinnvoll ist, wird individuell besprochen und setzt eine sorgfältige Vorbereitung voraus.
-
-
-
-**PRAXIS TAMMIK**  
-Psychologische Psychotherapie in Bonn  
-Brüdergasse 2 · 53111 Bonn  
-0228 9085705  
-[Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
-
-**PRAXIS**  
-Über uns  
-Psychotherapie  
-Traumatherapie & EMDR  
-ADHS-Diagnostik  
-Gruppenangebote  
-Kontakt
-
-**RECHTLICHES**  
-Impressum  
-Datenschutz

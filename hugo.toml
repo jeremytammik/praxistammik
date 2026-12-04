@@ -5,6 +5,48 @@ title = 'Praxis Tammik — Psychotherapie in Bonn'
 uglyURLs = true
 disableKinds = ['taxonomy', 'term']
 
+[module]
+  [[module.imports]]
+    path = 'quint'
+    [[module.imports.mounts]]
+      source = 'layouts'
+      target = 'layouts'
+    [[module.imports.mounts]]
+      source = 'static/css'
+      target = 'static/css'
+    [[module.imports.mounts]]
+      source = 'static/fonts'
+      target = 'static/fonts'
+
+[[menus.main]]
+name = 'Home'
+url = '/'
+weight = 10
+[[menus.main]]
+name = 'Über uns'
+url = '/team.html'
+weight = 20
+[[menus.main]]
+name = 'Psychotherapie'
+url = '/psychotherapie-bonn.html'
+weight = 30
+[[menus.main]]
+name = 'Traumatherapie & EMDR'
+url = '/traumatherapie-emdr-bonn.html'
+weight = 40
+[[menus.main]]
+name = 'Gruppentherapie'
+url = '/gruppenpsychotherapie.html'
+weight = 50
+[[menus.main]]
+name = 'ADHS Diagnostik'
+url = '/adhs-diagnostik.html'
+weight = 60
+[[menus.main]]
+name = 'Kontakt'
+url = '/kontakt.html'
+weight = 70
+
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
