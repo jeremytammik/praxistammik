@@ -66,7 +66,7 @@ Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
 In unserer Praxis in Bonn arbeiten drei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
 
-![](https://images.squarespace-cdn.com/content/v1/6abfb3d1217d051d4ee86ffd/580a9e24-8bc8-4190-bdf2-04d2c42e55d9/IMG_8200.jpeg)
+![](IMG_8200.jpeg)
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -90,7 +90,7 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 
 ### Lina Tammik
 
-![](https://images.squarespace-cdn.com/content/v1/6abfb3d1217d051d4ee86ffd/a78ac8ba-2335-4892-92ca-a8015bf579e8/Bild1.png)
+![](Bild1.png)
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -111,7 +111,7 @@ In meiner therapeutischen Arbeit ist mir eine wertschätzende und vertrauensvoll
 
 ### Kristina Thieser
 
-![](https://images.squarespace-cdn.com/content/v1/6abfb3d1217d051d4ee86ffd/feadfcc2-2e40-44d8-b2c2-54cfdff6c6f1/Bild2.png)
+![](Bild2.png)
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
