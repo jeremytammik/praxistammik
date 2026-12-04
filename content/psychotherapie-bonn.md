@@ -14,7 +14,7 @@ In unserer Praxis in der Bonner Innenstadt bieten wir ambulante Verhaltenstherap
 
 Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.
 
-# VERHALTENS-THERAPIE – VERSTEHEN UND VERÄNDERN
+# Verhaltens-Therapie – verstehen und verändern
 
 Wie wir arbeiten
 
@@ -100,4 +100,4 @@ Telefon: 0228 9085705
 
 [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
-[Kontakt & Sprechzeit](psychotherapie-bonn.html)
+[Kontakt & Sprechzeit](kontakt.html)
