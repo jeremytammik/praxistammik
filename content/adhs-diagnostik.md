@@ -82,4 +82,4 @@ Wenn Sie sich für eine ADHS-Diagnostik interessieren, können Sie sich während
 **Mittwochs von 10:10 bis 11:50 Uhr**  
 **Telefon: 0228 9085705**
 
-[Kontakt & Anfrage](adhs-diagnostik.html)
+{{< button-link href="adhs-diagnostik.html" >}}Kontakt & Anfrage{{< /button-link >}}

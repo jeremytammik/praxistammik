@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="{{ site.Language.Locale }}">
   {{ partial "head.html" . }}
-  <body{{ if .IsHome }} class="home"{{ end }}>
+  <body>
     {{ partial "header.html" . }}
     {{ block "main" . }}{{ end }}
     {{ partial "footer.html" . }}

@@ -36,4 +36,4 @@ Sobald konkrete Gruppen geplant sind, finden Sie auf dieser Seite Informationen 
 
 Bei allgemeinen Fragen zu unserer Praxis erreichen Sie uns während der telefonischen Sprechzeit mittwochs von 10:10–11:50 Uhr.
 
-[Kontakt & Sprechzeit](gruppenpsychotherapie.html)
+{{< button-link href="gruppenpsychotherapie.html" >}}Kontakt & Sprechzeit{{< /button-link >}}

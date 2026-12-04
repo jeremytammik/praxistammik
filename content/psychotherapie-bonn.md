@@ -104,4 +104,4 @@ Telefon: 0228 9085705
 
 [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
-[Kontakt & Sprechzeit](kontakt.html)
+{{< button-link href="kontakt.html" >}}Kontakt & Sprechzeit{{< /button-link >}}

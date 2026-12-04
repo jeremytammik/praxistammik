@@ -198,8 +198,7 @@ html {
 
 .button-link,
 .button-link:visited,
-.home .page-content .post p > a[href$="psychotherapie-bonn.html"],
-.home .page-content .post p > a[href$="kontakt.html"] {
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"] {
   display: inline-flex;
   min-width: 10rem;
   justify-content: center;
@@ -213,7 +212,7 @@ html {
 
 .page-intro .button-link,
 .page-intro .button-link:visited,
-.home .page-content .page-intro p > a[href$="psychotherapie-bonn.html"] {
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"] {
   color: #f5f5f5;
   text-decoration: none;
 }
@@ -222,20 +221,22 @@ html {
   margin-top: 2rem;
 }
 
+.button-link-container {
+  margin: 1.5rem 0;
+}
+
 .button-link:hover,
 .button-link:focus,
-.home .page-content .post p > a[href$="psychotherapie-bonn.html"]:hover,
-.home .page-content .post p > a[href$="psychotherapie-bonn.html"]:focus,
-.home .page-content .post p > a[href$="kontakt.html"]:hover,
-.home .page-content .post p > a[href$="kontakt.html"]:focus {
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:hover,
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:focus {
   background: #a74d4a;
   color: #f5f5f5;
 }
 
 .page-intro .button-link:hover,
 .page-intro .button-link:focus,
-.home .page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:hover,
-.home .page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:focus {
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:hover,
+.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:focus {
   background: #f5f5f5;
   color: #a74d4a;
 }

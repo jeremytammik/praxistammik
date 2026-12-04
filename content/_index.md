@@ -54,7 +54,7 @@ In unserer Praxis arbeiten zwei psychologische Psychotherapeutinnen mit untersch
 
 Lina Tammik · Kristina Thieser
 
-[Unser Team Kennenlernen](team.html)
+{{< button-link href="team.html" >}}Unser Team Kennenlernen{{< /button-link >}}
 
 # **Kontakt &** **Terminvereinbarung**
 
@@ -63,7 +63,7 @@ Lina Tammik · Kristina Thieser
 Telefon: 0228 9085705  
 E-Mail: [praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
-[Kontakt & Anfahrt](kontakt.html)
+{{< button-link href="kontakt.html" >}}Kontakt & Anfahrt{{< /button-link >}}
 
 ### **Telefonische Sprechzeit**
 

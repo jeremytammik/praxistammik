@@ -65,4 +65,4 @@ Wenn Sie eine Psychotherapie beginnen möchten oder Fragen zu unserem Angebot ha
 
 Wir klären gemeinsam, welches Angebot zu Ihrem Anliegen passt und informieren Sie über die nächsten Schritte.
 
-[Kontakt & Sprechzeiten](kontakt.html)
+{{< button-link href="kontakt.html" >}}Kontakt & Sprechzeiten{{< /button-link >}}
