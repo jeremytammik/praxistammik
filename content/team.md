@@ -60,8 +60,6 @@ Menü schließen
 
 [Kontakt](kontakt.html)
 
-
-
 # Über uns
 
 Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
