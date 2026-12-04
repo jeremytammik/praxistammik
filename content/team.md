@@ -10,7 +10,7 @@ Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
 In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
 
-![](lina.jpg)
+{{< team-profile name="Lina Tammik" image="lina.jpg" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -32,9 +32,9 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 - Elternzeitvertretung in der Praxis Mireille Flores Silva in Bonn 2018-2019
 - Seit 2019 niedergelassen als Psychologische Psychotherapeutin in Bonn
 
-### Lina Tammik
+{{< /team-profile >}}
 
-![](kristina.webp)
+{{< team-profile name="Kristina Thieser" image="kristina.webp" imageSide="right" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -53,7 +53,7 @@ In meiner therapeutischen Arbeit ist mir eine wertschätzende und vertrauensvoll
 - 2019–2023 Psychologin in der Allgemeinpsychiatrischen Tagesklinik des St. Elisabeth Krankenhauses Lahnstein, mit Einzel- und Gruppengesprächen sowie Diagnostik
 - 2018–2019 praktische Tätigkeit in den MEDIAN Kliniken Daun, unter anderem als Bezugstherapeutin in der Suchtbehandlung
 
-### Kristina Thieser
+{{< /team-profile >}}
 
 ## Möchten Sie uns kennenlernen?
 

@@ -10,23 +10,42 @@
   font-weight: bold;
 }
 
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 :root {
-  --primary-bg: #f7f4f1;
-  --primary-text: #382e2c;
-  --secondary-text: #382e2c;
-  --link-color: #914b4c;
+  --primary-bg: #eae6e1;
+  --primary-text: #302825;
+  --secondary-text: #302825;
+  --link-color: #8c4544;
 }
 
 body {
   font-family: "PraxisOpenSauce", sans-serif;
+  font-size: 1.05rem;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary-bg: #f7f4f1;
-    --primary-text: #382e2c;
-    --secondary-text: #382e2c;
-    --link-color: #914b4c;
+    --primary-bg: #eae6e1;
+    --primary-text: #302825;
+    --secondary-text: #302825;
+    --link-color: #8c4544;
   }
 
   img {
@@ -50,17 +69,18 @@ body {
   gap: 1rem 2rem;
   flex-wrap: wrap;
   padding: 1.5rem clamp(1rem, 5vw, 4rem);
-  background: #302a29;
+  background: #121212;
 }
 
 .site-header a,
 .site-header a:visited {
-  color: #fff;
+  color: #f5f5f5;
 }
 
 .site-header .site-name {
-  font-family: Georgia, serif;
-  font-size: 1.3rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 
 .site-header .menu ul {
@@ -85,13 +105,23 @@ body {
 .page-content h1,
 .page-content h2,
 .page-content h3 {
-  font-family: Georgia, serif;
+  color: #914b4c;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
   line-height: 1.2;
 }
 
 .page-content h1 {
   font-size: clamp(2rem, 4vw, 3.5rem);
   margin-top: 3rem;
+}
+
+.page-content h2 {
+  font-size: clamp(1.7rem, 3vw, 2rem);
+}
+
+.page-content h3 {
+  font-size: clamp(1.5rem, 2.5vw, 1.8rem);
 }
 
 .page-content h1:first-child,
@@ -107,12 +137,53 @@ body {
   object-fit: contain;
 }
 
+.page-content .post:has(.team-profile) {
+  max-width: none;
+}
+
+.team-profile {
+  display: grid;
+  gap: 2rem;
+  margin: 5rem 0;
+}
+
+.team-profile__portrait {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.page-content .team-profile__portrait img {
+  width: min(100%, 18.25rem);
+}
+
+.team-profile__text {
+  min-width: 0;
+}
+
+@media (min-width: 50rem) {
+  .team-profile {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 6rem);
+  }
+
+  .team-profile--image-right .team-profile__portrait {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .team-profile--image-right .team-profile__text {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
 .site-footer {
   align-items: flex-start;
   flex-wrap: wrap;
   gap: 2rem;
   padding: 3rem clamp(1rem, 5vw, 4rem);
-  background: #e9e3dd;
+  background: #ded8d2;
   font-size: .9rem;
 }
 

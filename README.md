@@ -33,6 +33,14 @@ The shared navigation and footer are in `layouts/partials/`; page text remains
 in `content/`. Quint's CSS is extended by `static/css/custom.css`. Only its
 layouts, stylesheet and fonts are published, not its demo images.
 
+The team page uses the `team-profile` shortcode to keep each portrait and
+biography together; set `imageSide="right"` to place the portrait on the right
+on desktop.
+
+Headings use the locally hosted Cormorant Garamond font under the
+[SIL Open Font License](static/fonts/OFL-Cormorant.txt); body text uses Quint's
+Open Sauce font. No fonts are requested from Squarespace or a font CDN.
+
 ## Draft deployment
 
 The `main` branch is deployed to [GitHub Pages](https://jeremytammik.github.io/praxistammik/)
