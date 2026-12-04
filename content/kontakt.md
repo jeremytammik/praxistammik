@@ -14,7 +14,7 @@ Wenn Sie sich für eine Psychotherapie oder ADHS-Diagnostik interessieren, könn
 Brüdergasse 2  
 53111 Bonn
 
-**Telefon:** 0228 9085705  
+**Telefon:** [0228 9085705](tel:+492289085705)  
 **E-Mail:** [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
 **Telefonische Sprechzeit**  
