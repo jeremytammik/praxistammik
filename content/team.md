@@ -14,7 +14,13 @@ In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit 
 
 {{< /content-section >}}
 
-{{< team-profile name="Lina Tammik" image="lina.jpg" background="light" >}}
+{{< content-section background="light" class="team-photo-section" >}}
+
+![Lina Tammik und Kristina Thieser](img/team.webp)
+
+{{< /content-section >}}
+
+{{< team-profile name="Lina Tammik" image="img/lina_portrait.webp" background="light" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -38,7 +44,7 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 
 {{< /team-profile >}}
 
-{{< team-profile name="Kristina Thieser" image="kristina.webp" imageSide="right" background="light" >}}
+{{< team-profile name="Kristina Thieser" image="img/kristina_portrait.webp" imageSide="right" background="light" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 

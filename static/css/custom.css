@@ -189,6 +189,24 @@ html {
   text-decoration: underline;
 }
 
+.page-content .team-photo-section {
+  padding: 0;
+}
+
+.team-photo-section p {
+  margin: 0;
+}
+
+.page-content .team-photo-section img {
+  display: block;
+  width: 100%;
+  height: clamp(16rem, 42vw, 38rem);
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
 .offers-section > h1 {
   margin-top: 0;
   margin-bottom: 2.5rem;
@@ -320,6 +338,8 @@ html {
 .page-content .team-profile__portrait img {
   width: min(100%, 32rem);
   max-height: none;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
 }
 
 .team-profile__text {
