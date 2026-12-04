@@ -143,32 +143,50 @@ html {
   margin-inline: auto;
 }
 
-.page-intro {
+.content-section {
   box-sizing: border-box;
-  margin: -3rem calc(50% - 50vw) 3rem;
+  margin: 0 calc(50% - 50vw);
   padding: 3rem max(calc((100% - 70rem) / 2), clamp(1rem, 5vw, 4rem)) 4rem;
+}
+
+.page-content .post > .content-section:first-child {
+  margin-top: -3rem;
+}
+
+.content-section--red {
   background: #a74d4a;
   color: #f5f5f5;
 }
 
-.page-content .page-intro h1,
-.page-content .page-intro h2,
-.page-content .page-intro h3 {
+.content-section--light {
+  background: #eae6e1;
+  color: #302825;
+}
+
+.content-section--dark {
+  background: #a74d4a;
   color: #f5f5f5;
 }
 
-.page-content .page-intro h1:first-child {
+.page-content .content-section--red h1,
+.page-content .content-section--red h2,
+.page-content .content-section--red h3,
+.page-content .content-section--dark h1,
+.page-content .content-section--dark h2,
+.page-content .content-section--dark h3 {
+  color: #f5f5f5;
+}
+
+.page-content .content-section h1:first-child {
   margin-top: 0;
 }
 
-.page-intro a,
-.page-intro a:visited {
+.content-section--red a,
+.content-section--red a:visited,
+.content-section--dark a,
+.content-section--dark a:visited {
   color: #f5f5f5;
   text-decoration: underline;
-}
-
-.offers-section {
-  padding-top: 1rem;
 }
 
 .offers-section > h1 {
@@ -198,7 +216,7 @@ html {
 
 .button-link,
 .button-link:visited,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"] {
+.page-content .content-section p > a[href$=".html"] {
   display: inline-flex;
   min-width: 10rem;
   justify-content: center;
@@ -210,9 +228,12 @@ html {
   text-transform: uppercase;
 }
 
-.page-intro .button-link,
-.page-intro .button-link:visited,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"] {
+.content-section--red .button-link,
+.content-section--red .button-link:visited,
+.content-section--dark .button-link,
+.content-section--dark .button-link:visited,
+.page-content .content-section--red p > a[href$=".html"],
+.page-content .content-section--dark p > a[href$=".html"] {
   color: #f5f5f5;
   text-decoration: none;
 }
@@ -227,16 +248,20 @@ html {
 
 .button-link:hover,
 .button-link:focus,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:hover,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:focus {
+.page-content .content-section p > a[href$=".html"]:hover,
+.page-content .content-section p > a[href$=".html"]:focus {
   background: #a74d4a;
   color: #f5f5f5;
 }
 
-.page-intro .button-link:hover,
-.page-intro .button-link:focus,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:hover,
-.page-content .page-intro p > a[href$="psychotherapie-bonn.html"]:focus {
+.content-section--red .button-link:hover,
+.content-section--red .button-link:focus,
+.content-section--dark .button-link:hover,
+.content-section--dark .button-link:focus,
+.page-content .content-section--red p > a[href$=".html"]:hover,
+.page-content .content-section--red p > a[href$=".html"]:focus,
+.page-content .content-section--dark p > a[href$=".html"]:hover,
+.page-content .content-section--dark p > a[href$=".html"]:focus {
   background: #f5f5f5;
   color: #a74d4a;
 }
@@ -283,7 +308,7 @@ html {
 .team-profile {
   display: grid;
   gap: 2rem;
-  margin: 5rem 0;
+  margin: 0;
 }
 
 .team-profile__portrait {
