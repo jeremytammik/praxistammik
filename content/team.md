@@ -1,6 +1,6 @@
 ---
 title: "Psychotherapie Team Bonn | Praxis Tammik — Psychotherapie Tammik"
-description: "Lernen Sie das Team der Praxis Tammik in Bonn kennen: drei Psychologische Psychotherapeutinnen mit Schwerpunkt Verhaltenstherapie."
+description: "Lernen Sie das Team der Praxis Tammik in Bonn kennen: zwei Psychologische Psychotherapeutinnen mit Schwerpunkt Verhaltenstherapie."
 source: "team.html"
 ---
 
@@ -8,7 +8,7 @@ source: "team.html"
 
 Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
-In unserer Praxis in Bonn arbeiten drei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
+In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
 
 ![](IMG_8200.jpeg)
 
@@ -54,28 +54,6 @@ In meiner therapeutischen Arbeit ist mir eine wertschätzende und vertrauensvoll
 - 2018–2019 praktische Tätigkeit in den MEDIAN Kliniken Daun, unter anderem als Bezugstherapeutin in der Suchtbehandlung
 
 ### Kristina Thieser
-
-![](Bild2.png)
-
-*Psychologische Psychotherapeutin · Verhaltenstherapie*
-
-In meiner therapeutischen Arbeit ist es mir wichtig, einen geschützten Raum zu schaffen, in dem persönliche Schwierigkeiten offen angesprochen und neue Perspektiven entwickelt werden können. Gemeinsam versuchen wir, belastende Erfahrungen und wiederkehrende Muster besser zu verstehen und hilfreiche Wege im Umgang mit aktuellen Herausforderungen zu finden.
-
-**Qualifikationen**
-
-- Psychotherapieausbildung (Verhaltenstherapie) an der Köln-Bonner Akademie für Verhaltenstherapie
-- Zusatzqualifikation Gruppentherapie
-- Weiterbildung in Körperpsycho- und Bewegungstherapie (ABT)
-- Weiterbildung in Psychotraumatologie einschließlich EMDR-Zusatzseminaren
-
-**Beruflicher Werdegang**
-
-- Seit 2026 Mitarbeit in der Praxis Tammik
-- Seit 2025 Tätigkeit in der SiegReha Hennef, derzeit als leitende Psychologin im Bereich Psychosomatik/Psychologie
-- 2024–2025 Bezugstherapeutin in der SiegReha Hennef
-- 2022–2024 Bezugstherapeutin auf einer psychosomatischen Station der VAMED Rehaklinik Bad Berleburg
-
-### Teresa Terschüren
 
 ## Möchten Sie uns kennenlernen?
 
