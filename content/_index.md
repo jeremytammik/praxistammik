@@ -28,31 +28,25 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 
 {{< /page-intro >}}
 
-# Unsere Angebote
+{{< offers-grid >}}
 
-## **Psychotherapie**
-
+{{< offer-card title="Psychotherapie" link="psychotherapie-bonn.html" >}}
 Wir bieten Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren an. Im Mittelpunkt stehen die Behandlung psychischer Erkrankungen und die Entwicklung neuer Denk- und Verhaltensweisen.
+{{< /offer-card >}}
 
-[Mehr erfahren](psychotherapie-bonn.html)
-
-## Traumatherapie & EMDR
-
+{{< offer-card title="Traumatherapie & EMDR" link="traumatherapie-emdr-bonn.html" >}}
 Belastende und traumatische Erfahrungen können lange nachwirken. Mit traumatherapeutischen Verfahren und EMDR behandeln wir die psychischen Folgen solcher Erfahrungen.
+{{< /offer-card >}}
 
-[Mehr erfahren](traumatherapie-emdr-bonn.html)
-
-## Gruppentherapie
-
+{{< offer-card title="Gruppentherapie" link="gruppenpsychotherapie.html" >}}
 In unserer Praxis startet eine neue psychotherapeutische Gruppe für Erwachsene. Die Sitzungen finden donnerstags von 10:10 bis 11:50 Uhr statt. Aktuell sind noch wenige Plätze frei.
+{{< /offer-card >}}
 
-[Mehr erfahren](gruppenpsychotherapie.html)
-
-## ADHS-Diagnostik
-
+{{< offer-card title="ADHS-Diagnostik" link="adhs-diagnostik.html" >}}
 Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksichtigen wir sowohl aktuelle Beschwerden als auch die persönliche Entwicklung und mögliche andere Ursachen.
+{{< /offer-card >}}
 
-[Mehr erfahren](adhs-diagnostik.html)
+{{< /offers-grid >}}
 
 # Unser therapeutischer Anspruch
 

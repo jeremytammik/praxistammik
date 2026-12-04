@@ -1,0 +1,5 @@
+<article class="offer-card">
+  <h2>{{ .Get "title" }}</h2>
+  <p>{{ .Inner }}</p>
+  <a class="offer-card__link" href="{{ .Get "link" | relURL }}">Mehr erfahren</a>
+</article>
