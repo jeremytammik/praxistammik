@@ -4,7 +4,7 @@ description: ""
 source: "index.html"
 ---
 
-{{< content-section background="red" >}}
+{{< content-section background="red" class="distel-hero" >}}
 
 # Psychotherapie in Bonn
 
