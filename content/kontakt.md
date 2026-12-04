@@ -4,7 +4,7 @@ description: ""
 source: "kontakt.html"
 ---
 
-{{< page-intro >}}
+{{< content-section background="red" >}}
 
 # Kontakt
 
@@ -22,8 +22,9 @@ Mittwochs von 10:10 bis 11:50 Uhr
 
 Eine Online-Terminbuchung bieten wir derzeit nicht an.
 
-{{< /page-intro >}}
+{{< /content-section >}}
 
+{{< content-section background="light" >}}
 # Anfahrt & Praxis
 
 **Zentral in der Bonner Innenstadt**
@@ -43,3 +44,4 @@ Die **Marktgarage Bonn** befindet sich nur wenige Meter von der Praxis entfernt 
 **Anreise mit öffentlichen Verkehrsmitteln**
 
 Durch die zentrale Lage in der Bonner Innenstadt ist die Praxis gut mit öffentlichen Verkehrsmitteln erreichbar.
+{{< /content-section >}}

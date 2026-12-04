@@ -4,7 +4,7 @@ description: "Lernen Sie das Team der Praxis Tammik in Bonn kennen: zwei Psychol
 source: "team.html"
 ---
 
-{{< page-intro >}}
+{{< content-section background="red" >}}
 
 # Über uns
 
@@ -12,9 +12,9 @@ Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
 In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
 
-{{< /page-intro >}}
+{{< /content-section >}}
 
-{{< team-profile name="Lina Tammik" image="lina.jpg" >}}
+{{< team-profile name="Lina Tammik" image="lina.jpg" background="light" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -38,7 +38,7 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 
 {{< /team-profile >}}
 
-{{< team-profile name="Kristina Thieser" image="kristina.webp" imageSide="right" >}}
+{{< team-profile name="Kristina Thieser" image="kristina.webp" imageSide="right" background="light" >}}
 
 *Psychologische Psychotherapeutin · Verhaltenstherapie*
 
@@ -59,10 +59,12 @@ In meiner therapeutischen Arbeit ist mir eine wertschätzende und vertrauensvoll
 
 {{< /team-profile >}}
 
+{{< content-section background="red" >}}
 ## Möchten Sie uns kennenlernen?
 
 Wenn Sie eine Psychotherapie beginnen möchten oder Fragen zu unserem Angebot haben, können Sie sich gerne während unserer telefonischen Sprechzeit an uns wenden.
 
 Wir klären gemeinsam, welches Angebot zu Ihrem Anliegen passt und informieren Sie über die nächsten Schritte.
 
-{{< button-link href="kontakt.html" >}}Kontakt & Sprechzeiten{{< /button-link >}}
+[Kontakt & Sprechzeiten](kontakt.html)
+{{< /content-section >}}

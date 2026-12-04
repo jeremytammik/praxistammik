@@ -4,7 +4,7 @@ description: "Traumatherapie und EMDR in Bonn im Rahmen ambulanter Verhaltensthe
 source: "traumatherapie-emdr-bonn.html"
 ---
 
-{{< page-intro >}}
+{{< content-section background="red" >}}
 
 # Traumatherapie & EMDR
 
@@ -14,8 +14,9 @@ Belastende oder traumatische Erfahrungen können noch lange nachwirken und sich 
 
 In unserer Praxis bieten wir traumatherapeutisch orientierte Behandlung im Rahmen der Verhaltenstherapie an. Dabei setzen wir unter anderem EMDR ein.
 
-{{< /page-intro >}}
+{{< /content-section >}}
 
+{{< content-section background="light" >}}
 # Was ist EMDR?
 
 **Belastende Erfahrungen verarbeiten**
@@ -29,3 +30,4 @@ Bei EMDR wird die Erinnerung an belastende Erfahrungen gezielt in den therapeuti
 Ziel ist es, dass Erinnerungen weiterhin als Teil der eigenen Lebensgeschichte vorhanden sein können, dabei jedoch **weniger belastend erlebt werden**.
 
 **EMDR findet bei uns eingebettet in einen psychotherapeutischen Gesamtprozess statt.** Ob und zu welchem Zeitpunkt die Methode sinnvoll ist, wird individuell besprochen und setzt eine sorgfältige Vorbereitung voraus.
+{{< /content-section >}}
