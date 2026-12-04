@@ -1,0 +1,6 @@
+baseURL = 'https://jeremytammik.github.io/praxistammik/'
+locale = 'de-DE'
+defaultContentLanguage = 'de'
+title = 'Praxis Tammik — Psychotherapie in Bonn'
+uglyURLs = true
+disableKinds = ['taxonomy', 'term']
