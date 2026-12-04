@@ -191,3 +191,10 @@ body {
 .site-footer nav ul {
   flex-direction: column;
 }
+
+@media (max-width: 600px) {
+  .site-footer {
+    align-items: center;
+    text-align: center;
+  }
+}
