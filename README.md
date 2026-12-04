@@ -21,3 +21,9 @@ hugo
 The generated site is written to `public/`, which is excluded from version
 control. See [inventory.md](inventory.md) for the page list and remaining
 migration work.
+
+## Draft deployment
+
+The `main` branch is deployed to [GitHub Pages](https://jeremytammik.github.io/praxistammik/)
+with GitHub Actions. The deployment is an in-progress draft and updates on
+each push to `main`.

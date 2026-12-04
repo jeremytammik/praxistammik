@@ -4,3 +4,7 @@ defaultContentLanguage = 'de'
 title = 'Praxis Tammik — Psychotherapie in Bonn'
 uglyURLs = true
 disableKinds = ['taxonomy', 'term']
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
