@@ -4,6 +4,8 @@ description: ""
 source: "kontakt.html"
 ---
 
+{{< page-intro >}}
+
 # Kontakt
 
 Wenn Sie sich für eine Psychotherapie oder ADHS-Diagnostik interessieren, können Sie sich während unserer telefonischen Sprechzeit an uns wenden.
@@ -19,6 +21,8 @@ Brüdergasse 2
 Mittwochs von 10:10 bis 11:50 Uhr
 
 Eine Online-Terminbuchung bieten wir derzeit nicht an.
+
+{{< /page-intro >}}
 
 # Anfahrt & Praxis
 

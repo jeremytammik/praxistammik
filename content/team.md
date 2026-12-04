@@ -4,11 +4,15 @@ description: "Lernen Sie das Team der Praxis Tammik in Bonn kennen: zwei Psychol
 source: "team.html"
 ---
 
+{{< page-intro >}}
+
 # Über uns
 
 Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
 In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
+
+{{< /page-intro >}}
 
 {{< team-profile name="Lina Tammik" image="lina.jpg" >}}
 

@@ -40,6 +40,10 @@ body {
   font-size: 1.05rem;
 }
 
+html {
+  overflow-x: clip;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --primary-bg: #eae6e1;
@@ -136,6 +140,31 @@ body {
 
 .page-content .post {
   padding: 0;
+  margin-inline: auto;
+}
+
+.page-intro {
+  box-sizing: border-box;
+  margin: -3rem calc(50% - 50vw) 3rem;
+  padding: 3rem max(calc((100% - 70rem) / 2), clamp(1rem, 5vw, 4rem)) 4rem;
+  background: #a74d4a;
+  color: #f5f5f5;
+}
+
+.page-content .page-intro h1,
+.page-content .page-intro h2,
+.page-content .page-intro h3 {
+  color: #f5f5f5;
+}
+
+.page-content .page-intro h1:first-child {
+  margin-top: 0;
+}
+
+.page-intro a,
+.page-intro a:visited {
+  color: #f5f5f5;
+  text-decoration: underline;
 }
 
 .page-content h1,

@@ -4,6 +4,8 @@ description: "Traumatherapie und EMDR in Bonn im Rahmen ambulanter Verhaltensthe
 source: "traumatherapie-emdr-bonn.html"
 ---
 
+{{< page-intro >}}
+
 # Traumatherapie & EMDR
 
 Traumafolgen verstehen und belastende Erfahrungen verarbeiten
@@ -11,6 +13,8 @@ Traumafolgen verstehen und belastende Erfahrungen verarbeiten
 Belastende oder traumatische Erfahrungen können noch lange nachwirken und sich unter anderem in Ängsten, innerer Anspannung, Vermeidung, belastenden Erinnerungen oder dem Gefühl zeigen, von vergangenen Erfahrungen immer wieder eingeholt zu werden.
 
 In unserer Praxis bieten wir traumatherapeutisch orientierte Behandlung im Rahmen der Verhaltenstherapie an. Dabei setzen wir unter anderem EMDR ein.
+
+{{< /page-intro >}}
 
 # Was ist EMDR?
 

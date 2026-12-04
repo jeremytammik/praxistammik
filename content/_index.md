@@ -4,6 +4,8 @@ description: ""
 source: "index.html"
 ---
 
+{{< page-intro >}}
+
 # Psychotherapie in Bonn
 
 ### Verhaltenstherapie · Traumatherapie · EMDR · ADHS-Diagnostik
@@ -23,6 +25,8 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 [Mehr über Psychotherapie](psychotherapie-bonn.html)
 
 ![](praxis.jpg)
+
+{{< /page-intro >}}
 
 # Unsere Angebote
 

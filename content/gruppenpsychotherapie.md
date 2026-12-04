@@ -4,6 +4,8 @@ description: "Gruppenpsychotherapie für Erwachsene in Bonn: Die Praxis Tammik p
 source: "gruppenpsychotherapie.html"
 ---
 
+{{< page-intro >}}
+
 # Gruppentherapie
 
 **Gruppenangebote für Erwachsene**
@@ -13,6 +15,8 @@ Für viele Menschen und Problemstellungen ist eine Behandlung in der Gruppe bzw.
 Psychotherapie in der Gruppe bietet die Möglichkeit, gemeinsam mit anderen an persönlichen Themen zu arbeiten, neue Perspektiven zu entwickeln und Veränderungen im Alltag zu erproben. Im besten Fall lassen sich korrigierende Erfahrungen in Beziehungen machen und soziale Schwierigkeiten überwinden. Verbundenheit und Vertrauen gehören zu den WIrkprinzipien.
 
 Aktuell befindet sich eine Gruppe im Aufbau, die regelmäßig donnerstags von 10:10 bis 11:50 stattfinden soll. Hier sind aktuell noch wenige Plätze frei.
+
+{{< /page-intro >}}
 
 # Gemeinsam verstehen und Veränderung erproben
 

@@ -4,6 +4,8 @@ description: "Psychotherapie und Verhaltenstherapie in Bonn für Erwachsene sowi
 source: "psychotherapie-bonn.html"
 ---
 
+{{< page-intro >}}
+
 # Psychotherapie in Bonn
 
 ### Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren
@@ -13,6 +15,8 @@ Psychische Belastungen können ganz unterschiedliche Formen annehmen und sich au
 In unserer Praxis in der Bonner Innenstadt bieten wir ambulante Verhaltenstherapie für Erwachsene sowie für Jugendliche und junge Erwachsene ab 16 Jahren an. Gemeinsam betrachten wir nicht nur aktuelle Symptome, sondern auch persönliche Erfahrungen, Lebensumstände und Muster, die zu den bestehenden Schwierigkeiten beitragen können.
 
 Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.
+
+{{< /page-intro >}}
 
 # Verhaltens-Therapie – verstehen und verändern
 
