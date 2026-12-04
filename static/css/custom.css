@@ -154,7 +154,8 @@ body {
 }
 
 .page-content .team-profile__portrait img {
-  width: min(100%, 18.25rem);
+  width: min(100%, 32rem);
+  max-height: none;
 }
 
 .team-profile__text {

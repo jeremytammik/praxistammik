@@ -4,7 +4,7 @@ description: "Traumatherapie und EMDR in Bonn im Rahmen ambulanter Verhaltensthe
 source: "traumatherapie-emdr-bonn.html"
 ---
 
-# Trauma- THERAPIE & EMDR
+# Traumatherapie & EMDR
 
 Traumafolgen verstehen und belastende Erfahrungen verarbeiten
 
