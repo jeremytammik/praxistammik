@@ -12,18 +12,18 @@ In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit 
 
 {{< team-profile name="Lina Tammik" image="lina.jpg" >}}
 
-*Psychologische Psychotherapeutin · Verhaltenstherapie*
+**Psychologische Psychotherapeutin · Verhaltenstherapie**
 
 Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine psychotherapeutische Beziehung aufzubauen und das Vertrauen, das mir entgegen gebracht wird. Wertschätzung und Ressourcenorientierung sind die Grundwerte meiner Arbeitshaltung.
 
-**Qualifikationen**
+### Qualifikationen
 
 - Approbation als Psychologische Psychotherapeutin 2012
 - Zusatzqualifikation Kinder- und Jugendlichenpsychotherapie AKiP Köln
 - EMDR-Therapeutin, zertifiziert durch EMDRIA
 - Eintrag im Arztregister · Mitglied der Psychotherapeutenkammer
 
-**Ausbildung und Beruflicher Werdegang**
+### Ausbildung und Beruflicher Werdegang
 
 - Psychotherapieausbildung (Verhaltenstherapie) AVT Köln 2009-2012
 - Studium der Psychologie in Düsseldorf und Trier 2003-2009
@@ -36,18 +36,18 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 
 {{< team-profile name="Kristina Thieser" image="kristina.webp" imageSide="right" >}}
 
-*Psychologische Psychotherapeutin · Verhaltenstherapie*
+**Psychologische Psychotherapeutin · Verhaltenstherapie**
 
 In meiner therapeutischen Arbeit ist mir eine wertschätzende und vertrauensvolle Zusammenarbeit wichtig. Gemeinsam betrachten wir aktuelle Belastungen und deren Entstehungsbedingungen und entwickeln individuelle, alltagstaugliche Möglichkeiten für Veränderung.
 
-**Qualifikationen**
+### Qualifikationen
 
 - Psychotherapieausbildung (Verhaltenstherapie) am Eifeler Verhaltenstherapie-Institut Daun und am Annelise Heigl-Evers-Institut (IPR Rhein-Eifel)
 - Approbation als Psychologische Psychotherapeutin seit 2023
 - M. Sc. Psychologie, Justus-Liebig-Universität Gießen
 - B. Sc. Psychologie/Soziologie, Universität Koblenz-Landau
 
-**Beruflicher Werdegang**
+### Beruflicher Werdegang
 
 - Seit 2024 Mitarbeit in der Praxis Tammik sowie in der Praxis Anita Bandalo in Frechen
 - 2019–2023 Psychologin in der Allgemeinpsychiatrischen Tagesklinik des St. Elisabeth Krankenhauses Lahnstein, mit Einzel- und Gruppengesprächen sowie Diagnostik

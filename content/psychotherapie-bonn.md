@@ -6,35 +6,35 @@ source: "psychotherapie-bonn.html"
 
 # Psychotherapie in Bonn
 
-### Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren
+**Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren**
 
 Psychische Belastungen können ganz unterschiedliche Formen annehmen und sich auf viele Bereiche des Lebens auswirken. Manchmal stehen konkrete Beschwerden im Vordergrund, manchmal das Gefühl, in wiederkehrenden Gedanken, Gefühlen oder Verhaltensmustern festzustecken.
 
 In unserer Praxis in der Bonner Innenstadt bieten wir ambulante Verhaltenstherapie für Erwachsene sowie für Jugendliche und junge Erwachsene ab 16 Jahren an. Gemeinsam betrachten wir nicht nur aktuelle Symptome, sondern auch persönliche Erfahrungen, Lebensumstände und Muster, die zu den bestehenden Schwierigkeiten beitragen können.
 
-Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.
+**Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.**
 
-# VERHALTENS-THERAPIE – VERSTEHEN UND VERÄNDERN
+## Verhaltenstherapie – Verstehen und Verändern
 
-Wie wir arbeiten
+### Wie wir arbeiten
 
 Die Verhaltenstherapie geht davon aus, dass Denken, Fühlen und Handeln miteinander verbunden und durch Erfahrungen geprägt sind. Denk- und Verhaltensweisen, die früher hilfreich waren, können später zu Belastungen führen oder Veränderungen erschweren.
 
 In der Therapie betrachten wir gemeinsam, wie aktuelle Beschwerden entstanden sind und wodurch sie aufrechterhalten werden. Daraus entwickeln wir konkrete, individuell passende Veränderungsmöglichkeiten.
 
-**Schematherapie als ergänzender Ansatz**
+### Schematherapie als ergänzender Ansatz
 
 Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutische Methoden ein. Die Schematherapie richtet den Blick besonders auf wiederkehrende Denk-, Gefühls- und Verhaltensmuster und die dahinterliegenden emotionalen Bedürfnisse. Sie kann dabei helfen, solche Muster besser zu verstehen und schrittweise zu verändern.
 
-### WANN KANN PSYCHOTHERAPIE HILFREICH SEIN?
+## Wann kann Psychotherapie hilfreich sein?
 
 Menschen suchen aus ganz unterschiedlichen Gründen psychotherapeutische Unterstützung. Manchmal stehen konkrete psychische Beschwerden im Vordergrund, manchmal anhaltende Belastungen oder Lebenssituationen, die aus eigener Kraft nur schwer zu bewältigen sind.
 
-**Psychische Beschwerden**
+### Psychische Beschwerden
 
 Zum Beispiel Ängste und Panik, depressive Beschwerden, Erschöpfung, Zwänge, traumatische Erfahrungen, psychosomatische Beschwerden oder Schwierigkeiten im Umgang mit starken Gefühlen.
 
-**Belastende Lebenssituationen**
+### Belastende Lebenssituationen
 
 Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderungen, Krisen oder das Gefühl, immer wieder in ähnliche problematische Muster zu geraten, können Anlass sein, psychotherapeutische Unterstützung zu suchen.
 
@@ -42,7 +42,7 @@ Ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist, kann in ei
 
 ## Für wen wir da sind
 
-**Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren**
+### Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren
 
 Der Schwerpunkt unserer Praxis liegt auf der psychotherapeutischen Behandlung von Erwachsenen. Darüber hinaus bieten wir Psychotherapie für Jugendliche und junge Erwachsene ab 16 Jahren an.
 
