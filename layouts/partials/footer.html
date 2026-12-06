@@ -14,5 +14,11 @@
       {{ end }}
     </ul>
   </nav>
-  <div><strong>RECHTLICHES</strong><br>Impressum<br>Datenschutz</div>
+  <nav aria-label="Rechtliches">
+    <strong>RECHTLICHES</strong>
+    <ul>
+      <li><a href="{{ "rechtliches.html" | relURL }}#impressum">Impressum</a></li>
+      <li><a href="{{ "rechtliches.html" | relURL }}#datenschutz">Datenschutz</a></li>
+    </ul>
+  </nav>
 </footer>
