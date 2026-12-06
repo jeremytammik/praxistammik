@@ -20,7 +20,7 @@ Psychotherapie bedeutet für uns, gemeinsam zu verstehen, was Sie belastet, neue
 
 {{< content-section background="light" >}}
 
-### Unsere Therapeutische Arbeit
+### Unsere therapeutische Arbeit
 
 Wir behandeln unterschiedliche psychische Erkrankungen und Beschwerden. Dabei berücksichtigen wir neben den Symptomen auch persönliche Lebensumstände, Beziehungen und Erfahrungen.
 

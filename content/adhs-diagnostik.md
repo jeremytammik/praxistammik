@@ -6,7 +6,7 @@ source: "adhs-diagnostik.html"
 
 {{< content-section background="red" >}}
 
-## ADHS Diagnostik für erwachsene
+## ADHS Diagnostik für Erwachsene
 
 **Klarheit durch eine sorgfältige und differenzierte Diagnostik**
 
@@ -19,7 +19,7 @@ Ziel der Diagnostik ist eine fundierte Einschätzung und eine nachvollziehbare R
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
-## WANN KANN EINE ADHS-DIAGNOSTIK SINNVOLL SEIN?
+## Wann kann eine ADHS-Diagnostik sinnvoll sein?
 
 **ADHS kann sich im Erwachsenenalter sehr unterschiedlich zeigen.**
 
@@ -45,7 +45,7 @@ zum Beispiel wenn Beruf, Studium, Haushalt oder andere alltägliche Anforderunge
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-## SO LÄUFT DIE ADHS-DIAGNOSTIK AB
+## So läuft die ADHS-Diagnostik ab
 
 Eine ADHS-Diagnostik umfasst in unserer Praxis in der Regel **3–5 Termine**. Dabei betrachten wir sowohl die aktuelle Symptomatik als auch die persönliche Entwicklung seit der Kindheit.
 
@@ -63,7 +63,7 @@ Abschließend führen wir die verschiedenen Ergebnisse zusammen und besprechen d
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
-## KOSTEN & TERMIN-VEREINBARUNG
+## Kosten & Terminvereinbarung {#kosten--termin-vereinbarung}
 
 ### Kosten der ADHS-Diagnostik
 

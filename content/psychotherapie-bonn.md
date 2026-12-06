@@ -33,7 +33,7 @@ Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutisch
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-### WANN KANN PSYCHOTHERAPIE HILFREICH SEIN?
+### Wann kann Psychotherapie hilfreich sein?
 
 Menschen suchen aus ganz unterschiedlichen Gründen psychotherapeutische Unterstützung. Manchmal stehen konkrete psychische Beschwerden im Vordergrund, manchmal anhaltende Belastungen oder Lebenssituationen, die aus eigener Kraft nur schwer zu bewältigen sind.
 
@@ -65,29 +65,29 @@ Unsere Praxis ist auf die Behandlung von Erwachsenen sowie Jugendlichen ab 16 Ja
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-### SO LÄUFT EINE PSYCHOTHERAPIE AB
+### So läuft eine Psychotherapie ab
 
 Der Weg in eine Psychotherapie beginnt mit einem ersten persönlichen Kennenlernen. Schritt für Schritt klären wir gemeinsam, ob eine Behandlung sinnvoll ist und wie sie gestaltet werden kann.
 
-### 01 · ERSTKONTAKT
+### 01 · Erstkontakt
 
 Der erste Kontakt erfolgt über unsere telefonischen Sprechzeit. Dabei können Sie uns Ihr Anliegen kurz schildern und erfahren, ob derzeit ein Erstgespräch oder ein Platz auf unserer Warteliste möglich ist. Sie können uns auch per E-Mail kontaktieren.
 
-### 02 · PSYCHOTHERAPEUTISCHE SPRECHSTUNDE
+### 02 · Psychotherapeutische Sprechstunde
 
 In einem ersten persönlichen Gespräch geht es darum, Ihre aktuelle Situation und Ihre Beschwerden kennenzulernen. Gemeinsam klären wir, ob eine Psychotherapie angezeigt ist und welche nächsten Schritte sinnvoll sein können.
 
-### 03 · PROBATORISCHE SITZUNGEN
+### 03 · Probatorische Sitzungen
 
 Vor Beginn einer längerfristigen Therapie finden weitere Gespräche statt. Sie dienen dem gegenseitigen Kennenlernen, einer ausführlicheren Diagnostik und der gemeinsamen Entwicklung eines Verständnisses Ihrer Beschwerden und möglicher Therapieziele.
 
-### 04 · THERAPIE
+### 04 · Therapie
 
 Wenn wir uns für eine gemeinsame Therapie entscheiden, wird die Behandlung geplant und – soweit erforderlich – bei der Krankenversicherung beantragt. Die vereinbarten Ziele und das therapeutische Vorgehen überprüfen und entwickeln wir im Verlauf gemeinsam weiter.
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
-### KOSTEN & KRANKEN- VERSICHERUNG
+### Kosten & Krankenversicherung {#kosten--kranken--versicherung}
 
 **Gesetzliche Krankenversicherung**
 
@@ -105,7 +105,7 @@ Eine psychotherapeutische Behandlung ist auch als Selbstzahler:in möglich. Die 
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-## DER ERSTE SCHRITT IST EIN PERSÖNLICHES GESPRÄCH
+## Der erste Schritt ist ein persönliches Gespräch
 
 Wenn Sie überlegen, ob eine Psychotherapie für Sie passend sein könnte, können Sie sich während unserer telefonischen Sprechzeit an uns wenden. Dort besprechen wir Ihr Anliegen und informieren Sie über die Möglichkeiten für ein Erstgespräch oder einen Platz auf unserer Warteliste.
 

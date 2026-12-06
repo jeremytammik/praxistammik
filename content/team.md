@@ -33,7 +33,7 @@ Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine ps
 - EMDR-Therapeutin, zertifiziert durch EMDRIA
 - Eintrag im Arztregister · Mitglied der Psychotherapeutenkammer
 
-### Ausbildung und Beruflicher Werdegang
+### Ausbildung und beruflicher Werdegang
 
 - Psychotherapieausbildung (Verhaltenstherapie) AVT Köln 2009-2012
 - Studium der Psychologie in Düsseldorf und Trier 2003-2009

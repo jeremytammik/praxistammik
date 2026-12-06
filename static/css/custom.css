@@ -239,11 +239,9 @@ html {
 .page-content .team-photo-section img {
   display: block;
   width: 100%;
-  height: clamp(16rem, 42vw, 38rem);
+  height: auto;
   max-height: none;
   margin: 0;
-  object-fit: cover;
-  object-position: center 40%;
 }
 
 .offers-section > h1 {
@@ -416,30 +414,54 @@ html {
 }
 
 @media (max-width: 600px) {
+  .site-header {
+    gap: .5rem;
+    padding-block: 1rem;
+  }
+
+  .site-header .site-name {
+    flex: 1 1 0;
+    min-width: 0;
+    font-size: clamp(1.05rem, 5vw, 1.5rem);
+  }
+
   .site-header .site-navigation-label {
     display: block;
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
     margin: 0 0 0 auto;
-    padding: .35rem .7rem;
-    border: 1px solid #f5f5f5;
-    border-radius: .25rem;
     color: #f5f5f5;
-    font-size: .9rem;
-    line-height: 1.4;
+    font-size: 0;
+  }
+
+  .site-header .site-navigation-label::before,
+  .site-header .site-navigation-label::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    width: 28px;
+    height: 2px;
+    background: currentColor;
+  }
+
+  .site-header .site-navigation-label::before {
+    top: 17px;
   }
 
   .site-header .site-navigation-label::after {
-    display: inline-block;
-    margin-left: .5rem;
-    border: .3rem solid transparent;
-    border-top-color: currentColor;
-    content: "";
-    transform: translateY(.15rem);
+    top: 25px;
+  }
+
+  .site-header .site-navigation-toggle:checked + .site-navigation-label::before {
+    top: 21px;
+    transform: rotate(45deg);
   }
 
   .site-header .site-navigation-toggle:checked + .site-navigation-label::after {
-    border-top-color: transparent;
-    border-bottom-color: currentColor;
-    transform: translateY(-.15rem);
+    top: 21px;
+    transform: rotate(-45deg);
   }
 
   .site-header .menu {
@@ -490,7 +512,6 @@ body {
 }
 
 .site-header {
-  background: #6b4c47;
   box-shadow: 0 2px 8px rgba(48, 40, 37, .1);
 }
 
@@ -519,11 +540,6 @@ body {
 .content-section {
   padding-top: clamp(3rem, 6vw, 5rem);
   padding-bottom: clamp(3rem, 6vw, 5rem);
-}
-
-.content-section--red,
-.content-section--dark {
-  background-color: #6b4c47;
 }
 
 .content-section--light {
@@ -557,7 +573,7 @@ body {
 
 .offers-section .offer-card .button-link:hover,
 .offers-section .offer-card .button-link:focus {
-  background: #6b4c47;
+  background: #a74d4a;
   color: #fff;
 }
 

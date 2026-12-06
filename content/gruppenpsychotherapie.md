@@ -31,7 +31,7 @@ Welche Form und welche inhaltlichen Schwerpunkte unsere Gruppen haben werden, be
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-# GRUPPEN ANGEBOTE IN PLANUNG
+# Gruppenangebote in Planung {#gruppen-angebote-in-planung}
 
 Unsere Gruppenangebote für Erwachsene befinden sich derzeit im Aufbau.
 
