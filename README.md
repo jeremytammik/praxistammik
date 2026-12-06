@@ -37,9 +37,10 @@ The team page uses the `team-profile` shortcode to keep each portrait and
 biography together; set `imageSide="right"` to place the portrait on the right
 on desktop.
 
-Headings use the locally hosted Cormorant Garamond font under the
-[SIL Open Font License](static/fonts/OFL-Cormorant.txt); body text uses Quint's
-Open Sauce font. No fonts are requested from Squarespace or a font CDN.
+Headings use locally hosted Oswald and body text uses locally hosted Lato.
+Both are available under the SIL Open Font License:
+[Oswald](static/fonts/OFL-Oswald.txt) and [Lato](static/fonts/OFL-Lato.txt).
+No fonts are requested from Squarespace or a font CDN.
 
 ## Draft deployment
 

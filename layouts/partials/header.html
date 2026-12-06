@@ -1,7 +1,9 @@
 <a class="skip-link" href="#page">Zum Inhalt springen</a>
 <header class="site-header">
   <a class="site-name" href="{{ site.Home.RelPermalink }}">Psychotherapie Tammik</a>
-  <nav class="menu" aria-label="Hauptnavigation">
+  <input class="site-navigation-toggle" type="checkbox" id="site-navigation-toggle" aria-controls="primary-navigation">
+  <label class="site-navigation-label" for="site-navigation-toggle">Menü</label>
+  <nav class="menu" id="primary-navigation" aria-label="Hauptnavigation">
     <ul>
       {{ range site.Menus.main }}
         <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>

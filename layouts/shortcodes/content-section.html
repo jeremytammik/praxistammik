@@ -1,0 +1,8 @@
+{{- $background := .Get "background" | default "" -}}
+{{- $class := .Get "class" | default "" -}}
+{{- if not (in (slice "red" "light" "dark") $background) -}}
+  {{- errorf "content-section background must be red, light, or dark; got %q" $background -}}
+{{- end -}}
+<section class="content-section content-section--{{ $background }}{{ with $class }} {{ . }}{{ end }}">
+  {{ .Inner | markdownify }}
+</section>

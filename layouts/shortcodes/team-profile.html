@@ -1,4 +1,4 @@
-<section class="team-profile{{ if eq (.Get "imageSide") "right" }} team-profile--image-right{{ end }}" aria-labelledby="{{ .Get "name" | anchorize }}">
+<section class="team-profile content-section content-section--{{ .Get "background" | default "light" }}{{ if eq (.Get "imageSide") "right" }} team-profile--image-right{{ end }}" aria-labelledby="{{ .Get "name" | anchorize }}">
   <div class="team-profile__portrait">
     <img src="{{ .Get "image" | relURL }}" alt="{{ .Get "name" }}">
   </div>

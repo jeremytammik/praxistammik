@@ -4,45 +4,54 @@ description: "Psychotherapie und Verhaltenstherapie in Bonn für Erwachsene sowi
 source: "psychotherapie-bonn.html"
 ---
 
+{{< content-section background="red" >}}
+
 # Psychotherapie in Bonn
 
-**Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren**
+### Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren
 
 Psychische Belastungen können ganz unterschiedliche Formen annehmen und sich auf viele Bereiche des Lebens auswirken. Manchmal stehen konkrete Beschwerden im Vordergrund, manchmal das Gefühl, in wiederkehrenden Gedanken, Gefühlen oder Verhaltensmustern festzustecken.
 
 In unserer Praxis in der Bonner Innenstadt bieten wir ambulante Verhaltenstherapie für Erwachsene sowie für Jugendliche und junge Erwachsene ab 16 Jahren an. Gemeinsam betrachten wir nicht nur aktuelle Symptome, sondern auch persönliche Erfahrungen, Lebensumstände und Muster, die zu den bestehenden Schwierigkeiten beitragen können.
 
-**Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.**
+Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.
 
-## Verhaltenstherapie – Verstehen und Verändern
+{{< /content-section >}}
 
-### Wie wir arbeiten
+{{< content-section background="light" >}}
+# Verhaltens-Therapie – verstehen und verändern
+
+Wie wir arbeiten
 
 Die Verhaltenstherapie geht davon aus, dass Denken, Fühlen und Handeln miteinander verbunden und durch Erfahrungen geprägt sind. Denk- und Verhaltensweisen, die früher hilfreich waren, können später zu Belastungen führen oder Veränderungen erschweren.
 
 In der Therapie betrachten wir gemeinsam, wie aktuelle Beschwerden entstanden sind und wodurch sie aufrechterhalten werden. Daraus entwickeln wir konkrete, individuell passende Veränderungsmöglichkeiten.
 
-### Schematherapie als ergänzender Ansatz
+**Schematherapie als ergänzender Ansatz**
 
 Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutische Methoden ein. Die Schematherapie richtet den Blick besonders auf wiederkehrende Denk-, Gefühls- und Verhaltensmuster und die dahinterliegenden emotionalen Bedürfnisse. Sie kann dabei helfen, solche Muster besser zu verstehen und schrittweise zu verändern.
+{{< /content-section >}}
 
-## Wann kann Psychotherapie hilfreich sein?
+{{< content-section background="red" >}}
+### WANN KANN PSYCHOTHERAPIE HILFREICH SEIN?
 
 Menschen suchen aus ganz unterschiedlichen Gründen psychotherapeutische Unterstützung. Manchmal stehen konkrete psychische Beschwerden im Vordergrund, manchmal anhaltende Belastungen oder Lebenssituationen, die aus eigener Kraft nur schwer zu bewältigen sind.
 
-### Psychische Beschwerden
+**Psychische Beschwerden**
 
 Zum Beispiel Ängste und Panik, depressive Beschwerden, Erschöpfung, Zwänge, traumatische Erfahrungen, psychosomatische Beschwerden oder Schwierigkeiten im Umgang mit starken Gefühlen.
 
-### Belastende Lebenssituationen
+**Belastende Lebenssituationen**
 
 Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderungen, Krisen oder das Gefühl, immer wieder in ähnliche problematische Muster zu geraten, können Anlass sein, psychotherapeutische Unterstützung zu suchen.
 
 Ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist, kann in einem ersten Gespräch gemeinsam geklärt werden.
+{{< /content-section >}}
 
+{{< content-section background="light" >}}
 ## Für wen wir da sind
 
-### Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren
+**Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren**
 
 Der Schwerpunkt unserer Praxis liegt auf der psychotherapeutischen Behandlung von Erwachsenen. Darüber hinaus bieten wir Psychotherapie für Jugendliche und junge Erwachsene ab 16 Jahren an.
 
@@ -53,7 +62,9 @@ Die Behandlung wird individuell auf die jeweilige Lebenssituation und das persö
 **Gut zu wissen**
 
 Unsere Praxis ist auf die Behandlung von Erwachsenen sowie Jugendlichen ab 16 Jahren ausgerichtet. Eine psychotherapeutische Behandlung jüngerer Kinder bieten wir nicht an.
+{{< /content-section >}}
 
+{{< content-section background="red" >}}
 ### SO LÄUFT EINE PSYCHOTHERAPIE AB
 
 Der Weg in eine Psychotherapie beginnt mit einem ersten persönlichen Kennenlernen. Schritt für Schritt klären wir gemeinsam, ob eine Behandlung sinnvoll ist und wie sie gestaltet werden kann.
@@ -73,7 +84,9 @@ Vor Beginn einer längerfristigen Therapie finden weitere Gespräche statt. Sie 
 ### 04 · THERAPIE
 
 Wenn wir uns für eine gemeinsame Therapie entscheiden, wird die Behandlung geplant und – soweit erforderlich – bei der Krankenversicherung beantragt. Die vereinbarten Ziele und das therapeutische Vorgehen überprüfen und entwickeln wir im Verlauf gemeinsam weiter.
+{{< /content-section >}}
 
+{{< content-section background="light" >}}
 ### KOSTEN & KRANKEN- VERSICHERUNG
 
 **Gesetzliche Krankenversicherung**
@@ -89,7 +102,9 @@ Die Kostenübernahme für Psychotherapie richtet sich nach Ihrem individuellen V
 **Selbstzahler:innen**
 
 Eine psychotherapeutische Behandlung ist auch als Selbstzahler:in möglich. Die Abrechnung erfolgt nach der Gebührenordnung für Psychotherapeutinnen und Psychotherapeuten (GOP). Über die entstehenden Kosten informieren wir Sie vor Beginn der Behandlung transparent.
+{{< /content-section >}}
 
+{{< content-section background="red" >}}
 ## DER ERSTE SCHRITT IST EIN PERSÖNLICHES GESPRÄCH
 
 Wenn Sie überlegen, ob eine Psychotherapie für Sie passend sein könnte, können Sie sich während unserer telefonischen Sprechzeit an uns wenden. Dort besprechen wir Ihr Anliegen und informieren Sie über die Möglichkeiten für ein Erstgespräch oder einen Platz auf unserer Warteliste.
@@ -100,4 +115,5 @@ Telefon: 0228 9085705
 
 [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
-[Kontakt & Sprechzeit](psychotherapie-bonn.html)
+[Kontakt & Sprechzeit](kontakt.html)
+{{< /content-section >}}

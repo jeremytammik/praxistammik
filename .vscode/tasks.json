@@ -1,0 +1,54 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Hugo: Build site",
+			"type": "shell",
+			"command": "hugo",
+			"args": [
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Hugo: Serve site",
+			"type": "shell",
+			"command": "hugo",
+			"args": [
+				"server"
+			],
+			"isBackground": true,
+			"problemMatcher": {
+				"owner": "hugo",
+				"pattern": {
+					"regexp": "^$"
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "Start building sites",
+					"endsPattern": "Web Server is available at"
+				}
+			}
+		},
+		{
+			"label": "Hugo: Open local site",
+			"type": "process",
+			"command": "explorer.exe",
+			"args": [
+				"http://localhost:1313/praxistammik/"
+			],
+			"problemMatcher": []
+		},
+		{
+			"label": "Hugo: Serve and open local site",
+			"dependsOn": [
+				"Hugo: Serve site",
+				"Hugo: Open local site"
+			],
+			"dependsOrder": "sequence",
+			"group": "build"
+		}
+	]
+}
