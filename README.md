@@ -37,9 +37,10 @@ The team page uses the `team-profile` shortcode to keep each portrait and
 biography together; set `imageSide="right"` to place the portrait on the right
 on desktop.
 
-Headings use locally hosted Oswald and body text uses locally hosted Lato.
-Both are available under the SIL Open Font License:
-[Oswald](static/fonts/OFL-Oswald.txt) and [Lato](static/fonts/OFL-Lato.txt).
+Headings use locally hosted Source Serif 4, the site name uses Oswald, and
+body text uses Lato. All are available under the SIL Open Font License:
+[Source Serif 4](static/fonts/OFL-SourceSerif4.txt),
+[Oswald](static/fonts/OFL-Oswald.txt), and [Lato](static/fonts/OFL-Lato.txt).
 No fonts are requested from Squarespace or a font CDN.
 
 ## Draft deployment
