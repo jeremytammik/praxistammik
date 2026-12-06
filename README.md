@@ -1,8 +1,11 @@
 # Praxis Tammik website
 
-This project rebuilds the Praxis Tammik website as a Hugo-generated static
-site. The extracted Markdown pages are in `content/`; the downloaded and
-original source HTML is retained in `squarespace/` and `original/`.
+Web site source code for 
+
+- [https://psychotherapie-tammik.de/](https://psychotherapie-tammik.de/)
+
+The Praxis Tammik web site is a Hugo-generated static site built with 
+Markdown and CSS.
 
 ## Local development
 
