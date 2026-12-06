@@ -29,8 +29,7 @@ hugo
 ```
 
 The generated site is written to `public/`, which is excluded from version
-control. See [inventory.md](inventory.md) for the page list and remaining
-migration work.
+control.
 
 The shared navigation and footer are in `layouts/partials/`; page text remains
 in `content/`. Quint's CSS is extended by `static/css/custom.css`. Only its
