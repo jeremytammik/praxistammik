@@ -1,0 +1,5 @@
+{{- $destination := .Destination -}}
+{{- if findRE `^tel:\+?[0-9]+$` $destination -}}
+  {{- $destination = $destination | safeURL -}}
+{{- end -}}
+<a href="{{ $destination }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>

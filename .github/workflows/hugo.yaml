@@ -53,6 +53,9 @@ jobs:
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${RUNNER_TEMP}/.cache/hugo"
 
+      - name: Check contact links
+        run: sh tests/check-contact-links.sh public
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

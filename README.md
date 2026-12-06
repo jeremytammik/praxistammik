@@ -29,7 +29,11 @@ hugo
 ```
 
 The generated site is written to `public/`, which is excluded from version
-control.
+control. To check the contact links after building, run:
+
+```sh
+sh tests/check-contact-links.sh public
+```
 
 The shared navigation and footer are in `layouts/partials/`; page text remains
 in `content/`. Quint's CSS is extended by `static/css/custom.css`. Only its
