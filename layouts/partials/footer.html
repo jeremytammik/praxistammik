@@ -21,4 +21,7 @@
       <li><a href="{{ "rechtliches.html" | relURL }}#datenschutz">Datenschutz</a></li>
     </ul>
   </nav>
+  {{ if .IsHome }}
+  <small class="photo-credit">Titelbild: <a href="https://commons.wikimedia.org/wiki/File:Old_oak_in_a_buttercup_meadow_-_geograph.org.uk_-_1880466.jpg">Pauline E, Old oak in a buttercup meadow</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>; als WebP konvertiert.</small>
+  {{ end }}
 </footer>

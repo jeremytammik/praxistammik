@@ -56,6 +56,10 @@ body {
   line-height: 1.7;
 }
 
+.home-page {
+  background: var(--surface) url("../img/oak-meadow.webp") center top / max(100%, 80rem) auto no-repeat;
+}
+
 html {
   overflow-x: clip;
 }
@@ -105,6 +109,19 @@ html {
 .site-header a,
 .site-header a:visited {
   color: var(--ink-on-accent);
+}
+
+.site-header--home {
+  background: linear-gradient(rgba(255, 255, 255, .86), rgba(255, 255, 255, .86));
+}
+
+.site-header--home a,
+.site-header--home a:visited {
+  color: var(--ink);
+}
+
+.site-header--home .site-navigation-toggle:focus-visible {
+  outline-color: var(--ink);
 }
 
 .site-header .site-name {
@@ -160,6 +177,21 @@ html {
 .content-section--light {
   background: var(--surface);
   color: var(--ink);
+}
+
+.home-hero {
+  background: transparent;
+}
+
+.home-hero__content {
+  box-sizing: border-box;
+  width: min(100%, 38rem);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--surface);
+}
+
+.page-content .home-hero__content h1 {
+  margin-top: 0;
 }
 
 .page-content .content-section--red h1,
@@ -394,7 +426,16 @@ html {
   flex-direction: column;
 }
 
+.site-footer .photo-credit {
+  flex-basis: 100%;
+}
+
 @media (max-width: 600px) {
+  .home-page {
+    background-size: auto 28rem;
+    background-position: 70% top;
+  }
+
   .site-header {
     gap: .5rem;
     padding-block: 1rem;
@@ -419,6 +460,10 @@ html {
     color: var(--ink-on-accent);
     font-size: 0;
     cursor: pointer;
+  }
+
+  .site-header--home .site-navigation-toggle:not([hidden]) {
+    color: var(--ink);
   }
 
   .site-header .site-navigation-toggle::before,
@@ -465,6 +510,10 @@ html {
   .offers-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
+  }
+
+  .home-hero {
+    padding-top: 13rem;
   }
 
   .site-footer {

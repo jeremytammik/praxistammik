@@ -1,5 +1,5 @@
 <a class="skip-link" href="#page">Zum Inhalt springen</a>
-<header class="site-header">
+<header class="site-header{{ if .IsHome }} site-header--home{{ end }}">
   <a class="site-name" href="{{ site.Home.RelPermalink }}">Psychotherapie Tammik</a>
   <button class="site-navigation-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menü</button>
   <nav class="menu" id="primary-navigation" aria-label="Hauptnavigation">

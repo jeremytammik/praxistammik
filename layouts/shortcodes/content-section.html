@@ -4,5 +4,11 @@
   {{- errorf "content-section background must be red, light, or dark; got %q" $background -}}
 {{- end -}}
 <section class="content-section content-section--{{ $background }}{{ with $class }} {{ . }}{{ end }}">
-  {{ .Inner | markdownify }}
+  {{- if eq $class "home-hero" }}
+  <div class="home-hero__content">
+    {{ .Inner | markdownify }}
+  </div>
+  {{- else }}
+    {{ .Inner | markdownify }}
+  {{- end }}
 </section>
