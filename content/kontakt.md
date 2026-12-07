@@ -4,7 +4,7 @@ description: ""
 source: "kontakt.html"
 ---
 
-{{< content-section background="red" >}}
+{{< content-section background="red" class="practice-photo practice-photo--portrait" >}}
 
 # Kontakt
 
@@ -22,9 +22,11 @@ Mittwochs von 10:10 bis 11:50 Uhr
 
 Eine Online-Terminbuchung bieten wir derzeit nicht an.
 
+![Lina Tammik und Kristina Thieser in der Praxis](img/therapeutinnen.webp)
+
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="practice-photo" >}}
 # Anschrift und Anfahrt
 
 **Zentral in der Bonner Innenstadt**
@@ -44,4 +46,6 @@ Durch die zentrale Lage in der Bonner Innenstadt ist die Praxis gut mit öffentl
 **Anreise mit dem Auto**
 
 Die **Marktgarage Bonn** befindet sich nur wenige Meter von der Praxis entfernt und bietet eine Parkmöglichkeit in unmittelbarer Nähe.
+
+![Wartebereich der Praxis mit orangefarbenem Sofa](img/wartebereich.webp)
 {{< /content-section >}}

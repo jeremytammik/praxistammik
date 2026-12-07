@@ -18,7 +18,7 @@ Gemeinsam klären wir, was Ihnen wichtig ist und welche Veränderungen in Ihrem 
 
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="practice-photo" >}}
 # Verhaltenstherapie – verstehen und verändern
 
 Wie wir arbeiten
@@ -30,6 +30,8 @@ Wir schauen gemeinsam auf Ihre aktuelle Situation und darauf, welche Erfahrungen
 **Schematherapie als ergänzender Ansatz**
 
 Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutische Methoden ein. Die Schematherapie richtet den Blick besonders auf wiederkehrende Denk-, Gefühls- und Verhaltensmuster und die dahinterliegenden emotionalen Bedürfnisse. Sie kann dabei helfen, solche Muster besser zu verstehen und schrittweise zu verändern.
+
+![Zwei Sessel im hellen Therapieraum](img/therapieraum.webp)
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
@@ -48,7 +50,7 @@ Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderun
 In einem ersten Gespräch klären wir gemeinsam, ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist.
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="practice-photo practice-photo--portrait" >}}
 ## Für wen wir da sind
 
 **Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren**
@@ -62,6 +64,8 @@ Die Behandlung wird individuell auf die jeweilige Lebenssituation und das persö
 **Gut zu wissen**
 
 Unsere Praxis ist auf die Behandlung von Erwachsenen sowie Jugendlichen ab 16 Jahren ausgerichtet. Eine psychotherapeutische Behandlung jüngerer Kinder bieten wir nicht an.
+
+![Gerahmtes Bild mit einem Herz im Therapieraum](img/bild-herz.webp)
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
@@ -86,7 +90,7 @@ Vor dem Antrag auf eine längerfristige Psychotherapie finden probatorische Sitz
 Wenn wir uns für eine gemeinsame Therapie entscheiden, wird die Behandlung geplant und – soweit erforderlich – bei der Krankenversicherung beantragt. Die vereinbarten Ziele und das therapeutische Vorgehen überprüfen und entwickeln wir im Verlauf gemeinsam weiter.
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="practice-photo" >}}
 ### Kosten & Krankenversicherung {#kosten--kranken--versicherung}
 
 **Gesetzliche Krankenversicherung**
@@ -102,6 +106,8 @@ Die Kostenübernahme für Psychotherapie richtet sich nach Ihrem individuellen V
 **Selbstzahler:innen**
 
 Eine psychotherapeutische Behandlung ist auch als Selbstzahler:in möglich. Die Abrechnung erfolgt nach der Gebührenordnung für Psychotherapeutinnen und Psychotherapeuten (GOP). Über die entstehenden Kosten informieren wir Sie vor Beginn der Behandlung transparent.
+
+![Zwei Sessel in einem weiteren Gesprächsraum](img/gespraechsraum.webp)
 {{< /content-section >}}
 
 {{< content-section background="red" >}}

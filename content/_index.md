@@ -38,6 +38,14 @@ Wenn Ängste, depressive Verstimmungen, Erschöpfung, Zwänge oder traumatische 
 
 {{< /content-section >}}
 
+{{< content-section background="light" class="practice-photo-pair" >}}
+
+![Ein Sessel und Pflanzen im Therapieraum](praxis.jpg)
+
+![Bunte Matroschka-Figuren und eine Pflanze auf einem Regal](img/matroschkas.webp)
+
+{{< /content-section >}}
+
 {{< offers-grid >}}
 
 {{< offer-card title="Psychotherapie" link="psychotherapie-bonn.html" >}}

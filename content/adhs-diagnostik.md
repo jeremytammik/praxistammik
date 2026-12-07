@@ -4,7 +4,7 @@ description: ""
 source: "adhs-diagnostik.html"
 ---
 
-{{< content-section background="red" >}}
+{{< content-section background="red" class="practice-photo practice-photo--portrait" >}}
 
 ## ADHS-Diagnostik für Erwachsene
 
@@ -16,9 +16,11 @@ In unserer Praxis in Bonn bieten wir **ADHS-Diagnostik ausschließlich für Erwa
 
 Ziel der Diagnostik ist eine fundierte Einschätzung und eine verständliche Rückmeldung zu den Ergebnissen.
 
+![Blütenförmige Wandlampe in der Praxis](img/wandlampe.webp)
+
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="practice-photo practice-photo--portrait" >}}
 ## Wann kann eine ADHS-Diagnostik sinnvoll sein?
 
 **ADHS kann sich im Erwachsenenalter sehr unterschiedlich zeigen.**
@@ -42,6 +44,8 @@ zum Beispiel wenn Beruf, Studium, Haushalt oder andere alltägliche Anforderunge
 ***Nicht jede Konzentrations- oder Organisationsschwierigkeit ist Ausdruck einer ADHS.***
 
 *Ähnliche Symptome können unterschiedliche Ursachen haben. Deshalb ist uns eine sorgfältige diagnostische Einordnung wichtig.*
+
+![Regal mit Matroschka, Papierstern und kleinen Figuren](img/regal.webp)
 {{< /content-section >}}
 
 {{< content-section background="red" >}}

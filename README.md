@@ -30,3 +30,7 @@ No fonts are requested from Squarespace or a font CDN.
 The home-page background is [Old oak in a buttercup meadow](https://commons.wikimedia.org/wiki/File:Old_oak_in_a_buttercup_meadow_-_geograph.org.uk_-_1880466.jpg)
 by Pauline E, licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 The image has been converted to WebP; attribution also appears on the home page.
+
+The practice and team photographs are hosted locally. The additional practice
+photographs were retrieved from the original Squarespace site and resized as
+WebP images for the site.

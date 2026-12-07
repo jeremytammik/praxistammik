@@ -4,7 +4,7 @@ description: "Psychotherapeutische Gruppe für Erwachsene in Bonn: geplant donne
 source: "gruppenpsychotherapie.html"
 ---
 
-{{< content-section background="red" >}}
+{{< content-section background="red" class="practice-photo" >}}
 
 # Gruppentherapie
 
@@ -15,6 +15,8 @@ Gruppenpsychotherapie kann für unterschiedliche Anliegen eine passende Form der
 In der Gruppe arbeiten Sie gemeinsam mit anderen an persönlichen Themen, entwickeln neue Perspektiven und erproben Veränderungen im Alltag. Dabei können neue Erfahrungen im Umgang mit anderen entstehen. Verbundenheit und Vertrauen sind wichtige Wirkfaktoren.
 
 Wir bereiten eine psychotherapeutische Gruppe für Erwachsene vor. Geplant sind regelmäßige Treffen donnerstags von 10:10 bis 11:50 Uhr. Aktuell sind noch wenige Plätze frei.
+
+![Stuhlkreis im Gruppenraum der Praxis](img/gruppenraum.webp)
 
 {{< /content-section >}}
 
