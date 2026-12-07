@@ -198,6 +198,8 @@ html {
 
 .home-hero {
   background: transparent;
+  display: flex;
+  align-items: flex-start;
 }
 
 .home-hero__content {
@@ -560,8 +562,21 @@ html {
     gap: 2.5rem;
   }
 
+  .content-section {
+    padding: clamp(2rem, 4vw, 3rem) clamp(1rem, 5vw, 4rem);
+  }
+
+  .page-content .post > .content-section:first-child {
+    margin-top: 0;
+  }
+
   .home-hero {
-    padding-top: 13rem;
+    padding-top: 8rem;
+  }
+
+  .home-hero__content {
+    width: 100%;
+    padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 5vw, 4rem);
   }
 
   .site-footer {
