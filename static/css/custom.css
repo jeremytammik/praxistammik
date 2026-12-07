@@ -112,7 +112,7 @@ html {
 }
 
 .site-header--home {
-  background: linear-gradient(rgba(255, 255, 255, .86), rgba(255, 255, 255, .86));
+  background: linear-gradient(rgba(255, 255, 255, .72), rgba(255, 255, 255, .72));
 }
 
 .site-header--home a,
