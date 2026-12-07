@@ -31,4 +31,6 @@ body text uses Lato. All are available under the SIL Open Font License:
 No fonts are requested from Squarespace or a font CDN.
 
 The home-page mountain path, practice and team photographs are photos by Lina Tammik, hosted locally.
+The home-page background image URL includes a hash of the image, so browsers
+fetch a fresh copy when the photograph changes.
 

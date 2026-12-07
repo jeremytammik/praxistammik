@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="{{ site.Language.Locale }}">
   {{ partial "head.html" . }}
-  <body{{ if .IsHome }} class="home-page"{{ end }}>
+  <body{{ if .IsHome }} class="home-page" style="background-image: url('{{ "img/path.webp" | relURL }}?v={{ readFile "static/img/path.webp" | sha256 }}')"{{ end }}>
     {{ partial "header.html" . }}
     {{ block "main" . }}{{ end }}
     {{ partial "footer.html" . }}

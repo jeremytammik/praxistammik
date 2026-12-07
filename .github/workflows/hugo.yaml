@@ -59,6 +59,9 @@ jobs:
       - name: Check homepage structure
         run: python3 tests/check-homepage.py public/index.html
 
+      - name: Check homepage image cache version
+        run: sh tests/check-homepage-image.sh public
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

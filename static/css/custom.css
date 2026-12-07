@@ -58,7 +58,7 @@ body {
 }
 
 .home-page {
-  background: var(--surface) url("../img/path.webp") center top / max(100%, 80rem) auto no-repeat;
+  background: var(--surface) center top / max(100%, 80rem) auto no-repeat;
 }
 
 html {
