@@ -12,6 +12,8 @@ class Homepage(HTMLParser):
         self.hero_contact = False
         self.menu_button = None
         self.menu = None
+        self.sections = []
+        self.current_section = None
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
@@ -22,6 +24,11 @@ class Homepage(HTMLParser):
             self.hero_depth = 1
         elif tag == "section" and self.hero_depth:
             self.hero_depth += 1
+        if tag == "section":
+            self.current_section = {"classes": classes, "images": [], "text": ""}
+            self.sections.append(self.current_section)
+        if tag == "img" and self.current_section is not None:
+            self.current_section["images"].append(attrs)
         if self.hero_depth and tag == "a" and attrs.get("href") == "kontakt.html":
             self.hero_contact = True
         if tag == "button" and "site-navigation-toggle" in classes:
@@ -32,6 +39,12 @@ class Homepage(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "section" and self.hero_depth:
             self.hero_depth -= 1
+        if tag == "section":
+            self.current_section = None
+
+    def handle_data(self, data):
+        if self.current_section is not None:
+            self.current_section["text"] += data
 
 
 page = Homepage()
@@ -43,6 +56,29 @@ if any(current > previous + 1 for previous, current in zip(page.headings, page.h
     sys.exit("Homepage heading hierarchy skips a level")
 if not page.hero_contact:
     sys.exit("Homepage hero is missing its contact link")
+photo_sections = [
+    (index, section) for index, section in enumerate(page.sections)
+    if "photo-text-section" in section["classes"]
+]
+expected_photos = [
+    ("praxis.jpg", "Unsere therapeutische Arbeit"),
+    ("img/matroschkas.webp", "Wann kann Psychotherapie hilfreich sein?"),
+]
+if (
+    len(photo_sections) != len(expected_photos)
+    or any(
+        len(section["images"]) != 1
+        or not section["images"][0].get("src", "").endswith(src)
+        or not section["images"][0].get("alt")
+        or heading not in section["text"]
+        for (_, section), (src, heading) in zip(photo_sections, expected_photos)
+    )
+    or not any(
+        "offers-section" in section["classes"]
+        for section in page.sections[photo_sections[0][0] + 1:photo_sections[1][0]]
+    )
+):
+    sys.exit("Homepage practice photos must each accompany text, with the offers section between them")
 if (
     page.menu_button is None
     or page.menu is None

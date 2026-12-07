@@ -18,7 +18,7 @@ Gemeinsam klären wir, was Ihnen wichtig ist und welche Veränderungen in Ihrem 
 
 {{< /content-section >}}
 
-{{< content-section background="light" class="practice-photo" >}}
+{{< content-section background="light" >}}
 # Verhaltenstherapie – verstehen und verändern
 
 Wie wir arbeiten
@@ -30,11 +30,11 @@ Wir schauen gemeinsam auf Ihre aktuelle Situation und darauf, welche Erfahrungen
 **Schematherapie als ergänzender Ansatz**
 
 Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutische Methoden ein. Die Schematherapie richtet den Blick besonders auf wiederkehrende Denk-, Gefühls- und Verhaltensmuster und die dahinterliegenden emotionalen Bedürfnisse. Sie kann dabei helfen, solche Muster besser zu verstehen und schrittweise zu verändern.
-
-![Zwei Sessel im hellen Therapieraum](img/therapieraum.webp)
 {{< /content-section >}}
 
-{{< content-section background="red" >}}
+{{< content-section background="red" class="practice-photo" >}}
+![Zwei Sessel im hellen Therapieraum](img/therapieraum.webp)
+
 ### Wann kann Psychotherapie hilfreich sein?
 
 Menschen wenden sich aus unterschiedlichen Gründen an eine psychotherapeutische Praxis. Manche erleben konkrete psychische Symptome, andere anhaltende Belastungen oder Lebenssituationen, die allein schwer zu bewältigen sind.
@@ -50,7 +50,7 @@ Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderun
 In einem ersten Gespräch klären wir gemeinsam, ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist.
 {{< /content-section >}}
 
-{{< content-section background="light" class="practice-photo practice-photo--portrait" >}}
+{{< photo-text-section image="img/bild-herz.webp" alt="Gerahmtes Bild mit einem Herz im Therapieraum" portrait=true >}}
 ## Für wen wir da sind
 
 **Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren**
@@ -65,8 +65,7 @@ Die Behandlung wird individuell auf die jeweilige Lebenssituation und das persö
 
 Unsere Praxis ist auf die Behandlung von Erwachsenen sowie Jugendlichen ab 16 Jahren ausgerichtet. Eine psychotherapeutische Behandlung jüngerer Kinder bieten wir nicht an.
 
-![Gerahmtes Bild mit einem Herz im Therapieraum](img/bild-herz.webp)
-{{< /content-section >}}
+{{< /photo-text-section >}}
 
 {{< content-section background="red" >}}
 ### So läuft eine Psychotherapie ab

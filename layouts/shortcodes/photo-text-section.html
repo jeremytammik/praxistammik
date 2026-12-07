@@ -1,0 +1,6 @@
+<section class="content-section content-section--light photo-text-section{{ if .Get "portrait" }} photo-text-section--portrait{{ end }}">
+  <div class="photo-text-section__text">
+    {{ .Inner | markdownify }}
+  </div>
+  <img src="{{ .Get "image" | relURL }}" alt="{{ .Get "alt" }}">
+</section>

@@ -22,7 +22,7 @@ Psychotherapie bedeutet für uns, Sie und Ihr persönliches Anliegen in den Mitt
 
 {{< /content-section >}}
 
-{{< content-section background="light" >}}
+{{< photo-text-section image="praxis.jpg" alt="Ein Sessel und Pflanzen im Therapieraum" >}}
 
 ## Unsere therapeutische Arbeit
 
@@ -30,21 +30,7 @@ Wir behandeln unterschiedliche psychische Erkrankungen. Dabei richten wir den Bl
 
 Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische Beziehung.
 
-## Wann kann Psychotherapie hilfreich sein?
-
-Wenn Ängste, depressive Verstimmungen, Erschöpfung, Zwänge oder traumatische Erfahrungen den Alltag prägen, kann eine Psychotherapie infrage kommen. Auch wiederkehrende Konflikte oder persönliche Krisen können Anlass sein, ein Erstgespräch zu führen. Dabei klären wir gemeinsam, ob eine psychotherapeutische Behandlung zu Ihrem Anliegen passt.
-
-[Mehr über Psychotherapie](psychotherapie-bonn.html)
-
-{{< /content-section >}}
-
-{{< content-section background="light" class="practice-photo-pair" >}}
-
-![Ein Sessel und Pflanzen im Therapieraum](praxis.jpg)
-
-![Bunte Matroschka-Figuren und eine Pflanze auf einem Regal](img/matroschkas.webp)
-
-{{< /content-section >}}
+{{< /photo-text-section >}}
 
 {{< offers-grid >}}
 
@@ -65,6 +51,16 @@ Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksich
 {{< /offer-card >}}
 
 {{< /offers-grid >}}
+
+{{< photo-text-section image="img/matroschkas.webp" alt="Bunte Matroschka-Figuren und eine Pflanze auf einem Regal" >}}
+
+## Wann kann Psychotherapie hilfreich sein?
+
+Wenn Ängste, depressive Verstimmungen, Erschöpfung, Zwänge oder traumatische Erfahrungen den Alltag prägen, kann eine Psychotherapie infrage kommen. Auch wiederkehrende Konflikte oder persönliche Krisen können Anlass sein, ein Erstgespräch zu führen. Dabei klären wir gemeinsam, ob eine psychotherapeutische Behandlung zu Ihrem Anliegen passt.
+
+[Mehr über Psychotherapie](psychotherapie-bonn.html)
+
+{{< /photo-text-section >}}
 
 {{< content-section background="light" class="home-team-section" >}}
 
