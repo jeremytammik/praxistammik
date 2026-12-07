@@ -12,9 +12,9 @@ source: "adhs-diagnostik.html"
 
 Eine Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) kann sich auch im Erwachsenenalter auf unterschiedliche Lebensbereiche auswirken. Schwierigkeiten mit Aufmerksamkeit und Konzentration, Organisation, Impulsivität oder innerer Unruhe können dabei ebenso eine Rolle spielen wie das Gefühl, alltägliche Anforderungen nur mit großer Anstrengung bewältigen zu können.
 
-In unserer Praxis in Bonn bieten wir **ADHS-Diagnostik ausschließlich für Erwachsene** an. Dabei betrachten wir nicht nur aktuelle Beschwerden, sondern beziehen auch die persönliche Entwicklung und mögliche andere Erklärungen für bestehende Schwierigkeiten mit ein.
+In unserer Praxis in Bonn bieten wir **ADHS-Diagnostik ausschließlich für Erwachsene** an. Dabei betrachten wir nicht nur aktuelle Symptome, sondern beziehen auch die persönliche Entwicklung und mögliche andere Erklärungen für bestehende Schwierigkeiten mit ein.
 
-Ziel der Diagnostik ist eine fundierte Einschätzung und eine nachvollziehbare Rückmeldung zu den Ergebnissen sowie gegebenenfalls weitergehende Therapie bzw. Beratung zu weiteren Behandlungsmöglichkeiten.
+Ziel der Diagnostik ist eine fundierte Einschätzung und eine verständliche Rückmeldung zu den Ergebnissen.
 
 {{< /content-section >}}
 
@@ -23,7 +23,7 @@ Ziel der Diagnostik ist eine fundierte Einschätzung und eine nachvollziehbare R
 
 **ADHS kann sich im Erwachsenenalter sehr unterschiedlich zeigen.**
 
-Manche Menschen erleben bereits seit vielen Jahren Schwierigkeiten mit Konzentration, Organisation oder Zeitmanagement. Andere beginnen erst im Erwachsenenalter, sich mit der Frage nach einer möglichen ADHS auseinanderzusetzen – beispielsweise wenn Anforderungen in Beruf, Studium, Familie oder Alltag zunehmen.
+Manche Menschen haben seit vielen Jahren Schwierigkeiten mit Konzentration, Organisation oder Zeitmanagement. Andere beginnen erst im Erwachsenenalter, sich mit der Frage nach einer möglichen ADHS auseinanderzusetzen – beispielsweise wenn Anforderungen in Beruf, Studium, Familie oder Alltag zunehmen.
 
 Eine diagnostische Abklärung kann unter anderem sinnvoll sein, wenn Sie wiederholt Schwierigkeiten erleben mit:
 
@@ -41,7 +41,7 @@ zum Beispiel wenn Beruf, Studium, Haushalt oder andere alltägliche Anforderunge
 
 ***Nicht jede Konzentrations- oder Organisationsschwierigkeit ist Ausdruck einer ADHS.***
 
-*Ähnliche Beschwerden können unterschiedliche Ursachen haben. Deshalb ist uns eine sorgfältige diagnostische Einordnung wichtig.*
+*Ähnliche Symptome können unterschiedliche Ursachen haben. Deshalb ist uns eine sorgfältige diagnostische Einordnung wichtig.*
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
@@ -49,14 +49,15 @@ zum Beispiel wenn Beruf, Studium, Haushalt oder andere alltägliche Anforderunge
 
 Eine ADHS-Diagnostik umfasst in unserer Praxis in der Regel **3–5 Termine**. Dabei betrachten wir sowohl die aktuelle Symptomatik als auch die persönliche Entwicklung seit der Kindheit.
 
-**01 · Anamnese & aktuelle Beschwerden**  
+**01 · Anamnese & aktuelle Situation**
+
 In ausführlichen Gesprächen erfassen wir Ihre aktuelle Situation, bestehende Schwierigkeiten und deren Entwicklung.
 
 **02 · Fragebögen & weitere Informationen**  
 Ergänzend kommen standardisierte Fragebögen zum Einsatz. Soweit möglich, beziehen wir auch Angaben von Angehörigen sowie Grundschulzeugnisse mit ein.
 
 **03 · Klinisches Interview**  
-In einem ausführlichen diagnostischen Interview betrachten wir mögliche ADHS-Symptome im Erwachsenenalter und rückblickend in der Kindheit. Dabei berücksichtigen wir auch andere mögliche Erklärungen für die Beschwerden.
+In einem ausführlichen diagnostischen Interview betrachten wir mögliche ADHS-Symptome im Erwachsenenalter und rückblickend in der Kindheit. Dabei berücksichtigen wir auch andere mögliche Erklärungen für diese Symptome.
 
 **04 · Auswertung & Rückmeldung**  
 Abschließend führen wir die verschiedenen Ergebnisse zusammen und besprechen die diagnostische Einschätzung ausführlich mit Ihnen.
@@ -82,7 +83,7 @@ Eine ADHS-Diagnostik kann auch als Selbstzahlerleistung erfolgen. Über Ablauf u
 
 ### Terminvereinbarung
 
-Wenn Sie sich für eine ADHS-Diagnostik interessieren, können Sie sich während unserer telefonischen Sprechzeit an uns wenden. Dabei können wir zunächst klären, ob unser diagnostisches Angebot zu Ihrem Anliegen passt.
+Wenn Sie sich für eine ADHS-Diagnostik interessieren, können Sie uns während der telefonischen Sprechzeit anrufen oder eine E-Mail schreiben. Wir klären zunächst, ob unser diagnostisches Angebot zu Ihrem Anliegen passt.
 
 **Mittwochs von 10:10 bis 11:50 Uhr**  
 **Telefon: 0228 9085705**

@@ -25,9 +25,9 @@ EMDR steht für **Eye Movement Desensitization and Reprocessing** und ist eine w
 
 Belastende Erfahrungen können auch lange Zeit später noch nachwirken. Erinnerungen, Bilder, Gedanken, Gefühle oder körperliche Reaktionen können sich aufdrängen oder in bestimmten Situationen erneut aktiviert werden.
 
-Bei EMDR wird die Erinnerung an belastende Erfahrungen gezielt in den therapeutischen Prozess einbezogen. Ein charakteristisches Element ist die sogenannte **bilaterale Stimulation**, häufig durch angeleitete Augenbewegungen. Sie begleitet die Verarbeitung der belastenden Erinnerung.
+Bei EMDR wird die Erinnerung an belastende Erfahrungen gezielt in den therapeutischen Prozess einbezogen. Häufig folgen Sie dabei mit den Augen einem Reiz, der abwechselnd von links nach rechts geführt wird. Diese bilaterale (beidseitige) Stimulation ist ein charakteristisches Element der Methode.
 
-Ziel ist es, dass Erinnerungen weiterhin als Teil der eigenen Lebensgeschichte vorhanden sein können, dabei jedoch **weniger belastend erlebt werden**.
+Ziel ist, dass Sie die Erinnerung als Teil Ihrer Lebensgeschichte einordnen können und sie Sie weniger belastet.
 
 **EMDR findet bei uns eingebettet in einen psychotherapeutischen Gesamtprozess statt.** Ob und zu welchem Zeitpunkt die Methode sinnvoll ist, wird individuell besprochen und setzt eine sorgfältige Vorbereitung voraus.
 {{< /content-section >}}

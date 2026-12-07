@@ -8,7 +8,7 @@ source: "kontakt.html"
 
 # Kontakt
 
-Wenn Sie sich für eine Psychotherapie oder ADHS-Diagnostik interessieren, können Sie sich während unserer telefonischen Sprechzeit an uns wenden.
+Wenn Sie sich für eine Psychotherapie oder ADHS-Diagnostik interessieren, können Sie uns während der telefonischen Sprechzeit anrufen oder eine E-Mail schreiben.
 
 **Praxis Tammik**  
 Brüdergasse 2  
@@ -25,7 +25,7 @@ Eine Online-Terminbuchung bieten wir derzeit nicht an.
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
-# Anfahrt & Praxis
+# Anschrift und Anfahrt
 
 **Zentral in der Bonner Innenstadt**
 
@@ -37,11 +37,11 @@ Brüdergasse 2
 
 Die Praxisräume befinden sich im **1. Stock**. Bitte beachten Sie, dass das Gebäude **über keinen Aufzug verfügt** und die Praxis daher leider nicht barrierefrei zugänglich ist.
 
+**Anreise mit öffentlichen Verkehrsmitteln**
+
+Durch die zentrale Lage in der Bonner Innenstadt ist die Praxis gut mit öffentlichen Verkehrsmitteln erreichbar. Wenn es für Sie möglich ist, empfehlen wir die Anreise mit Bus oder Bahn.
+
 **Anreise mit dem Auto**
 
 Die **Marktgarage Bonn** befindet sich nur wenige Meter von der Praxis entfernt und bietet eine Parkmöglichkeit in unmittelbarer Nähe.
-
-**Anreise mit öffentlichen Verkehrsmitteln**
-
-Durch die zentrale Lage in der Bonner Innenstadt ist die Praxis gut mit öffentlichen Verkehrsmitteln erreichbar.
 {{< /content-section >}}

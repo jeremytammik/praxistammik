@@ -10,7 +10,7 @@ source: "team.html"
 
 Psychotherapie ist für uns eine gemeinsame Arbeit auf Augenhöhe.
 
-In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Uns verbindet die Verhaltenstherapie als gemeinsames therapeutisches Verfahren sowie eine wertschätzende, transparente und individuell ausgerichtete Arbeitsweise.
+In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Wir arbeiten beide verhaltenstherapeutisch und legen Wert auf eine wertschätzende, transparente und individuell ausgerichtete Zusammenarbeit.
 
 {{< /content-section >}}
 

@@ -10,11 +10,11 @@ source: "psychotherapie-bonn.html"
 
 ### Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren
 
-Psychische Belastungen können ganz unterschiedliche Formen annehmen und sich auf viele Bereiche des Lebens auswirken. Manchmal stehen konkrete Beschwerden im Vordergrund, manchmal das Gefühl, in wiederkehrenden Gedanken, Gefühlen oder Verhaltensmustern festzustecken.
+Psychische Belastungen können ganz unterschiedliche Formen annehmen und sich auf viele Bereiche des Lebens auswirken. Manchmal stehen konkrete psychische Symptome im Vordergrund, manchmal das Gefühl, in wiederkehrenden Gedanken, Gefühlen oder Verhaltensmustern festzustecken.
 
 In unserer Praxis in der Bonner Innenstadt bieten wir ambulante Verhaltenstherapie für Erwachsene sowie für Jugendliche und junge Erwachsene ab 16 Jahren an. Gemeinsam betrachten wir nicht nur aktuelle Symptome, sondern auch persönliche Erfahrungen, Lebensumstände und Muster, die zu den bestehenden Schwierigkeiten beitragen können.
 
-Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individuelle Möglichkeiten für Veränderung zu entwickeln.
+Gemeinsam klären wir, was Ihnen wichtig ist und welche Veränderungen in Ihrem Alltag möglich und hilfreich sein können.
 
 {{< /content-section >}}
 
@@ -25,7 +25,7 @@ Wie wir arbeiten
 
 Die Verhaltenstherapie geht davon aus, dass Denken, Fühlen und Handeln miteinander verbunden und durch Erfahrungen geprägt sind. Denk- und Verhaltensweisen, die früher hilfreich waren, können später zu Belastungen führen oder Veränderungen erschweren.
 
-In der Therapie betrachten wir gemeinsam, wie aktuelle Beschwerden entstanden sind und wodurch sie aufrechterhalten werden. Daraus entwickeln wir konkrete, individuell passende Veränderungsmöglichkeiten.
+Wir schauen gemeinsam auf Ihre aktuelle Situation und darauf, welche Erfahrungen, Gedanken und Verhaltensweisen damit zusammenhängen. Daraus entwickeln wir Ziele und Veränderungsmöglichkeiten, die zu Ihnen und Ihrem Alltag passen.
 
 **Schematherapie als ergänzender Ansatz**
 
@@ -35,17 +35,17 @@ Ergänzend zur Verhaltenstherapie setzen wir bei Bedarf auch schematherapeutisch
 {{< content-section background="red" >}}
 ### Wann kann Psychotherapie hilfreich sein?
 
-Menschen suchen aus ganz unterschiedlichen Gründen psychotherapeutische Unterstützung. Manchmal stehen konkrete psychische Beschwerden im Vordergrund, manchmal anhaltende Belastungen oder Lebenssituationen, die aus eigener Kraft nur schwer zu bewältigen sind.
+Menschen wenden sich aus unterschiedlichen Gründen an eine psychotherapeutische Praxis. Manche erleben konkrete psychische Symptome, andere anhaltende Belastungen oder Lebenssituationen, die allein schwer zu bewältigen sind.
 
-**Psychische Beschwerden**
+**Psychische Symptome und Belastungen**
 
-Zum Beispiel Ängste und Panik, depressive Beschwerden, Erschöpfung, Zwänge, traumatische Erfahrungen, psychosomatische Beschwerden oder Schwierigkeiten im Umgang mit starken Gefühlen.
+Zum Beispiel Ängste und Panik, depressive Symptome, Erschöpfung, Zwänge, traumatische Erfahrungen, psychosomatische Symptome oder Schwierigkeiten im Umgang mit starken Gefühlen.
 
 **Belastende Lebenssituationen**
 
-Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderungen, Krisen oder das Gefühl, immer wieder in ähnliche problematische Muster zu geraten, können Anlass sein, psychotherapeutische Unterstützung zu suchen.
+Auch wiederkehrende Konflikte, Beziehungsschwierigkeiten, belastende Veränderungen, Krisen oder das Gefühl, immer wieder in ähnliche problematische Muster zu geraten, können Anlass sein, eine Psychotherapie zu beginnen.
 
-Ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist, kann in einem ersten Gespräch gemeinsam geklärt werden.
+In einem ersten Gespräch klären wir gemeinsam, ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist.
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
@@ -53,7 +53,7 @@ Ob eine Psychotherapie für Ihre persönliche Situation sinnvoll ist, kann in ei
 
 **Psychotherapie für Erwachsene und junge Menschen ab 16 Jahren**
 
-Der Schwerpunkt unserer Praxis liegt auf der psychotherapeutischen Behandlung von Erwachsenen. Darüber hinaus bieten wir Psychotherapie für Jugendliche und junge Erwachsene ab 16 Jahren an.
+Wir bieten Psychotherapie für Erwachsene sowie für Jugendliche ab 16 Jahren an. Für Jugendliche im Alter von 16 und 17 Jahren ist Lina Tammik die Ansprechpartnerin. Kristina Thieser behandelt Erwachsene ab 18 Jahren.
 
 Gerade in der Übergangsphase zwischen Jugend und Erwachsenenalter können besondere Herausforderungen entstehen – etwa bei der Ablösung vom Elternhaus, in Schule, Ausbildung oder Studium, in Beziehungen oder bei der Entwicklung einer eigenen Identität und Zukunftsperspektive.
 
@@ -71,15 +71,15 @@ Der Weg in eine Psychotherapie beginnt mit einem ersten persönlichen Kennenlern
 
 ### 01 · Erstkontakt
 
-Der erste Kontakt erfolgt über unsere telefonischen Sprechzeit. Dabei können Sie uns Ihr Anliegen kurz schildern und erfahren, ob derzeit ein Erstgespräch oder ein Platz auf unserer Warteliste möglich ist. Sie können uns auch per E-Mail kontaktieren.
+Sie können uns mittwochs während der telefonischen Sprechzeit anrufen oder uns eine E-Mail schreiben. Teilen Sie uns gern kurz mit, was Sie beschäftigt. Wir informieren Sie über die aktuelle Terminverfügbarkeit und die nächsten Schritte.
 
 ### 02 · Psychotherapeutische Sprechstunde
 
-In einem ersten persönlichen Gespräch geht es darum, Ihre aktuelle Situation und Ihre Beschwerden kennenzulernen. Gemeinsam klären wir, ob eine Psychotherapie angezeigt ist und welche nächsten Schritte sinnvoll sein können.
+In einem persönlichen Gespräch lernen wir Ihr Anliegen und Ihre Situation kennen. Gemeinsam klären wir, ob eine Psychotherapie geeignet ist und welche nächsten Schritte passen.
 
 ### 03 · Probatorische Sitzungen
 
-Vor Beginn einer längerfristigen Therapie finden weitere Gespräche statt. Sie dienen dem gegenseitigen Kennenlernen, einer ausführlicheren Diagnostik und der gemeinsamen Entwicklung eines Verständnisses Ihrer Beschwerden und möglicher Therapieziele.
+Vor dem Antrag auf eine längerfristige Psychotherapie finden probatorische Sitzungen statt. Sie sind erforderlich und dienen dem gegenseitigen Kennenlernen, der diagnostischen Einschätzung und der gemeinsamen Klärung möglicher Therapieziele. Für eine Kostenübernahme durch die gesetzliche Krankenversicherung ist eine Diagnose erforderlich.
 
 ### 04 · Therapie
 
@@ -107,10 +107,11 @@ Eine psychotherapeutische Behandlung ist auch als Selbstzahler:in möglich. Die 
 {{< content-section background="red" >}}
 ## Der erste Schritt ist ein persönliches Gespräch
 
-Wenn Sie überlegen, ob eine Psychotherapie für Sie passend sein könnte, können Sie sich während unserer telefonischen Sprechzeit an uns wenden. Dort besprechen wir Ihr Anliegen und informieren Sie über die Möglichkeiten für ein Erstgespräch oder einen Platz auf unserer Warteliste.
+Wenn Sie ein Erstgespräch vereinbaren möchten, erreichen Sie uns während der telefonischen Sprechzeit oder per E-Mail.
 
 **Telefonische Sprechzeit**  
-Mittwochs von 10:10 bis 11:50 Uhr  
+Mittwochs von 10:10 bis 11:50 Uhr
+
 Telefon: 0228 9085705
 
 [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)

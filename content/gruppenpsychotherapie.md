@@ -1,6 +1,6 @@
 ---
 title: "Gruppenpsychotherapie Bonn | Praxis Tammik — Psychotherapie Tammik"
-description: "Gruppenpsychotherapie für Erwachsene in Bonn: Die Praxis Tammik plant derzeit psychotherapeutische Gruppenangebote. Weitere Informationen folgen."
+description: "Psychotherapeutische Gruppe für Erwachsene in Bonn: geplant donnerstags von 10:10 bis 11:50 Uhr. Aktuell sind noch wenige Plätze frei."
 source: "gruppenpsychotherapie.html"
 ---
 
@@ -10,34 +10,18 @@ source: "gruppenpsychotherapie.html"
 
 **Gruppenangebote für Erwachsene**
 
-Für viele Menschen und Problemstellungen ist eine Behandlung in der Gruppe bzw. Kombinationsbehandlung mit Gruppen- und Einzeltherapie eine große Bereicherung.
+Gruppenpsychotherapie kann für unterschiedliche Anliegen eine passende Form der psychotherapeutischen Behandlung sein. Sie kann auch mit einer Einzeltherapie kombiniert werden.
 
-Psychotherapie in der Gruppe bietet die Möglichkeit, gemeinsam mit anderen an persönlichen Themen zu arbeiten, neue Perspektiven zu entwickeln und Veränderungen im Alltag zu erproben. Im besten Fall lassen sich korrigierende Erfahrungen in Beziehungen machen und soziale Schwierigkeiten überwinden. Verbundenheit und Vertrauen gehören zu den Wirkprinzipien.
+In der Gruppe arbeiten Sie gemeinsam mit anderen an persönlichen Themen, entwickeln neue Perspektiven und erproben Veränderungen im Alltag. Dabei können neue Erfahrungen im Umgang mit anderen entstehen. Verbundenheit und Vertrauen sind wichtige Wirkfaktoren.
 
-Aktuell befindet sich eine Gruppe im Aufbau, die regelmäßig donnerstags von 10:10 bis 11:50 stattfinden soll. Hier sind aktuell noch wenige Plätze frei.
+Wir bereiten eine psychotherapeutische Gruppe für Erwachsene vor. Geplant sind regelmäßige Treffen donnerstags von 10:10 bis 11:50 Uhr. Aktuell sind noch wenige Plätze frei.
 
-{{< /content-section >}}
-
-{{< content-section background="light" >}}
-# Gemeinsam verstehen und Veränderung erproben
-
-**Psychotherapie in der Gruppe**
-
-In einer psychotherapeutischen Gruppe können eigene Erfahrungen und Verhaltensmuster aus unterschiedlichen Perspektiven betrachtet werden. Dabei kann auch die Erfahrung hilfreich sein, mit bestimmten Schwierigkeiten nicht allein zu sein.
-
-Die Gruppe bietet einen geschützten Rahmen, um neue Sichtweisen zu entwickeln, Veränderungen auszuprobieren und voneinander zu lernen.
-
-Welche Form und welche inhaltlichen Schwerpunkte unsere Gruppen haben werden, befindet sich derzeit noch in Planung.
 {{< /content-section >}}
 
 {{< content-section background="red" >}}
-# Gruppenangebote in Planung {#gruppen-angebote-in-planung}
+# Interesse an der Gruppe? {#interesse-an-der-gruppe}
 
-Unsere Gruppenangebote für Erwachsene befinden sich derzeit im Aufbau.
-
-Sobald konkrete Gruppen geplant sind, finden Sie auf dieser Seite Informationen zu Themen, Beginn, Ablauf und den Möglichkeiten zur Teilnahme.
-
-Bei allgemeinen Fragen zu unserer Praxis erreichen Sie uns während der telefonischen Sprechzeit mittwochs von 10:10–11:50 Uhr.
+Wenn Sie mehr über die Gruppe erfahren möchten oder klären wollen, ob sie zu Ihrem Anliegen passt, erreichen Sie uns während der telefonischen Sprechzeit. Sie können uns auch eine E-Mail schreiben.
 
 [Kontakt & Sprechzeit](kontakt.html)
 {{< /content-section >}}

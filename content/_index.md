@@ -14,7 +14,7 @@ Für Erwachsene und Jugendliche ab 16 Jahren
 
 Raum für Veränderung.
 
-Psychotherapie bedeutet für uns, gemeinsam zu verstehen, was Sie belastet, neue Perspektiven zu entwickeln und Schritt für Schritt wieder mehr Handlungsspielraum zu gewinnen.
+Psychotherapie bedeutet für uns, Sie und Ihr persönliches Anliegen in den Mittelpunkt zu stellen. Gemeinsam entwickeln wir ein Verständnis Ihrer Situation und schauen, welche Veränderungen in Ihrem Alltag möglich und hilfreich sein können.
 
 {{< /content-section >}}
 
@@ -22,9 +22,13 @@ Psychotherapie bedeutet für uns, gemeinsam zu verstehen, was Sie belastet, neue
 
 ### Unsere therapeutische Arbeit
 
-Wir behandeln unterschiedliche psychische Erkrankungen und Beschwerden. Dabei berücksichtigen wir neben den Symptomen auch persönliche Lebensumstände, Beziehungen und Erfahrungen.
+Wir behandeln unterschiedliche psychische Erkrankungen. Dabei richten wir den Blick auf Sie und Ihre persönliche Situation und berücksichtigen Ihre Lebensumstände, Beziehungen und Erfahrungen.
 
 Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische Beziehung.
+
+## Wann kann Psychotherapie hilfreich sein?
+
+Wenn Ängste, depressive Verstimmungen, Erschöpfung, Zwänge oder traumatische Erfahrungen den Alltag prägen, kann eine Psychotherapie infrage kommen. Auch wiederkehrende Konflikte oder persönliche Krisen können Anlass sein, ein Erstgespräch zu führen. Dabei klären wir gemeinsam, ob eine psychotherapeutische Behandlung zu Ihrem Anliegen passt.
 
 [Mehr über Psychotherapie](psychotherapie-bonn.html)
 
@@ -35,7 +39,7 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 {{< offers-grid >}}
 
 {{< offer-card title="Psychotherapie" link="psychotherapie-bonn.html" >}}
-Wir bieten Verhaltenstherapie für Erwachsene und Jugendliche ab 16 Jahren an. Im Mittelpunkt stehen die Behandlung psychischer Erkrankungen und die Entwicklung neuer Denk- und Verhaltensweisen.
+Wir richten die Verhaltenstherapie an Ihrer persönlichen Situation und Ihren Anliegen aus. Gemeinsam entwickeln wir passende Ziele und Möglichkeiten für Veränderungen im Alltag.
 {{< /offer-card >}}
 
 {{< offer-card title="Traumatherapie & EMDR" link="traumatherapie-emdr-bonn.html" >}}
@@ -43,11 +47,11 @@ Belastende und traumatische Erfahrungen können lange nachwirken. Mit traumather
 {{< /offer-card >}}
 
 {{< offer-card title="Gruppentherapie" link="gruppenpsychotherapie.html" >}}
-In unserer Praxis startet eine neue psychotherapeutische Gruppe für Erwachsene. Die Sitzungen finden donnerstags von 10:10 bis 11:50 Uhr statt. Aktuell sind noch wenige Plätze frei.
+Wir bereiten eine neue psychotherapeutische Gruppe für Erwachsene vor. Geplant sind Sitzungen donnerstags von 10:10 bis 11:50 Uhr. Aktuell sind noch wenige Plätze frei.
 {{< /offer-card >}}
 
 {{< offer-card title="ADHS-Diagnostik" link="adhs-diagnostik.html" >}}
-Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksichtigen wir sowohl aktuelle Beschwerden als auch die persönliche Entwicklung und mögliche andere Ursachen.
+Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksichtigen wir sowohl aktuelle Symptome als auch die persönliche Entwicklung und mögliche andere Ursachen.
 {{< /offer-card >}}
 
 {{< /offers-grid >}}
@@ -77,9 +81,9 @@ E-Mail: [praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
 ### **Telefonische Sprechzeit**
 
-Mittwochs von 11:10 bis 12:50 Uhr
+Mittwochs von 10:10 bis 11:50 Uhr
 
-Terminwünsche und erste Anliegen können Sie während unserer telefonischen Sprechzeit mit unserer Praxisassistenz besprechen.
+Während unserer telefonischen Sprechzeit können Sie Terminwünsche und erste Anliegen mit unserer Praxisassistenz besprechen. Sie können uns auch per E-Mail schreiben.
 
 Eine Online-Terminbuchung bieten wir derzeit nicht an.
 
