@@ -19,7 +19,7 @@ disableKinds = ['taxonomy', 'term']
       target = 'static/fonts'
 
 [[menus.main]]
-name = 'Home'
+name = 'Startseite'
 url = '/'
 weight = 10
 [[menus.main]]

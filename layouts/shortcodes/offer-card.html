@@ -1,5 +1,5 @@
 <article class="offer-card">
-  <h2>{{ .Get "title" }}</h2>
+  <h3>{{ .Get "title" }}</h3>
   <p>{{ .Inner }}</p>
-  <a class="button-link" href="{{ .Get "link" | relURL }}">Mehr erfahren</a>
+  <a class="button-link" href="{{ .Get "link" | relURL }}" aria-label="Mehr erfahren: {{ .Get "title" }}">Mehr erfahren</a>
 </article>

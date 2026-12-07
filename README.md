@@ -33,11 +33,14 @@ control. To check the contact links after building, run:
 
 ```sh
 sh tests/check-contact-links.sh public
+python3 tests/check-homepage.py public/index.html
 ```
 
 The shared navigation and footer are in `layouts/partials/`; page text remains
 in `content/`. Quint's CSS is extended by `static/css/custom.css`. Only its
 layouts, stylesheet and fonts are published, not its demo images.
+The mobile navigation uses `static/js/navigation.js`; without JavaScript,
+the navigation remains visible.
 
 The team page uses the `team-profile` shortcode to keep each portrait and
 biography together; set `imageSide="right"` to place the portrait on the right

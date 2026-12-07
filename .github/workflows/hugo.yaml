@@ -56,6 +56,9 @@ jobs:
       - name: Check contact links
         run: sh tests/check-contact-links.sh public
 
+      - name: Check homepage structure
+        run: python3 tests/check-homepage.py public/index.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

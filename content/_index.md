@@ -4,15 +4,19 @@ description: ""
 source: "index.html"
 ---
 
-{{< content-section background="red" class="distel-hero" >}}
+{{< content-section background="red" class="home-hero" >}}
 
 # Psychotherapie in Bonn
 
-### Verhaltenstherapie · Traumatherapie · EMDR · ADHS-Diagnostik
+**Verhaltenstherapie · Traumatherapie · EMDR · ADHS-Diagnostik**
 
 Für Erwachsene und Jugendliche ab 16 Jahren
 
 Raum für Veränderung.
+
+[Kontakt & Terminvereinbarung](kontakt.html)
+
+Telefonische Sprechzeit: mittwochs von 10:10 bis 11:50 Uhr. Sie können uns auch per E-Mail schreiben.
 
 Psychotherapie bedeutet für uns, Sie und Ihr persönliches Anliegen in den Mittelpunkt zu stellen. Gemeinsam entwickeln wir ein Verständnis Ihrer Situation und schauen, welche Veränderungen in Ihrem Alltag möglich und hilfreich sein können.
 
@@ -20,7 +24,7 @@ Psychotherapie bedeutet für uns, Sie und Ihr persönliches Anliegen in den Mitt
 
 {{< content-section background="light" >}}
 
-### Unsere therapeutische Arbeit
+## Unsere therapeutische Arbeit
 
 Wir behandeln unterschiedliche psychische Erkrankungen. Dabei richten wir den Blick auf Sie und Ihre persönliche Situation und berücksichtigen Ihre Lebensumstände, Beziehungen und Erfahrungen.
 
@@ -31,8 +35,6 @@ Grundlage unserer therapeutischen Arbeit ist eine vertrauensvolle therapeutische
 Wenn Ängste, depressive Verstimmungen, Erschöpfung, Zwänge oder traumatische Erfahrungen den Alltag prägen, kann eine Psychotherapie infrage kommen. Auch wiederkehrende Konflikte oder persönliche Krisen können Anlass sein, ein Erstgespräch zu führen. Dabei klären wir gemeinsam, ob eine psychotherapeutische Behandlung zu Ihrem Anliegen passt.
 
 [Mehr über Psychotherapie](psychotherapie-bonn.html)
-
-![](praxis.jpg)
 
 {{< /content-section >}}
 
@@ -56,13 +58,15 @@ Wir bieten eine umfassende ADHS-Diagnostik für Erwachsene an. Dabei berücksich
 
 {{< /offers-grid >}}
 
-{{< content-section background="light" >}}
+{{< content-section background="light" class="home-team-section" >}}
 
-# Unser therapeutischer Anspruch
+## Unser therapeutischer Anspruch
 
 In unserer Praxis arbeiten zwei psychologische Psychotherapeutinnen mit unterschiedlichen beruflichen Erfahrungen und fachlichen Schwerpunkten. Gemeinsam ist uns eine wertschätzende, vertrauensvolle und fachlich fundierte psychotherapeutische Arbeit.
 
 Lina Tammik · Kristina Thieser
+
+![Lina Tammik und Kristina Thieser](img/team.webp)
 
 [Unser Team kennenlernen](team.html)
 
@@ -70,11 +74,13 @@ Lina Tammik · Kristina Thieser
 
 {{< content-section background="red" >}}
 
-# **Kontakt &** **Terminvereinbarung**
+## Kontakt & Terminvereinbarung
 
-## Praxis Tammik Brüdergasse 2 53111 Bonn
+**Praxis Tammik**\
+Brüdergasse 2\
+53111 Bonn
 
-Telefon: 0228 9085705  
+Telefon: [0228 9085705](tel:+492289085705)\
 E-Mail: [praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
 
 [Kontakt & Anfahrt](kontakt.html)
