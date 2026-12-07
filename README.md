@@ -30,9 +30,7 @@ body text uses Lato. All are available under the SIL Open Font License:
 [Oswald](static/fonts/OFL-Oswald.txt), and [Lato](static/fonts/OFL-Lato.txt).
 No fonts are requested from Squarespace or a font CDN.
 
-The home-page background is a mountain path image.
-by Pauline E, licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
-The image has been converted to WebP; attribution also appears on the home page.
+The home-page background is a mountain path image; photo by Lina Tammik.
 
 The practice and team photographs are hosted locally. The additional practice
 photographs were retrieved from the original Squarespace site and resized as
