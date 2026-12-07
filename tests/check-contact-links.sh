@@ -22,3 +22,48 @@ if grep -q '#ZgotmplZ' "$site"/*.html; then
   echo "A generated page contains a rejected link" >&2
   exit 1
 fi
+
+python3 - "$site" <<'PY'
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+
+
+class AddressLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.current = None
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.current = [dict(attrs).get("href"), "", 0]
+        elif tag == "br" and self.current is not None:
+            self.current[1] += " "
+            self.current[2] += 1
+
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current[1] += data
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.current is not None:
+            self.links.append(self.current)
+            self.current = None
+
+
+url = "https://www.google.com/maps/place/bruedergasse+2+d-53111+bonn+germany"
+for filename, expected_count, expected_breaks in (
+    ("index.html", 1, 0),
+    ("kontakt.html", 2, 1),
+):
+    parser = AddressLinks()
+    parser.feed((Path(sys.argv[1]) / filename).read_text(encoding="utf-8"))
+    links = [
+        (href, breaks)
+        for href, text, breaks in parser.links
+        if " ".join(text.split()) in {"Brüdergasse 2 · 53111 Bonn", "Brüdergasse 2 53111 Bonn"}
+    ]
+    if links != [(url, expected_breaks)] * expected_count:
+        sys.exit(f"{filename}: address links are missing or incorrectly rendered: {links}")
+PY
