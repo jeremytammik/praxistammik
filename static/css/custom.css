@@ -37,6 +37,7 @@
 
 :root {
   --surface: #fff;
+  --surface-rgb: 255, 255, 255;
   --surface-card: #f5f0ec;
   --surface-footer: #e8dfd8;
   --accent: #a74d4a;
@@ -203,7 +204,7 @@ html {
   box-sizing: border-box;
   width: min(100%, 38rem);
   padding: clamp(1.5rem, 3vw, 2.5rem);
-  background: var(--surface);
+  background: rgba(var(--surface-rgb), 0.85);
 }
 
 .page-content .home-hero__content h1 {
