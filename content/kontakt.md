@@ -11,8 +11,8 @@ source: "kontakt.html"
 Wenn Sie sich für eine Psychotherapie oder ADHS-Diagnostik interessieren, können Sie uns während der telefonischen Sprechzeit anrufen oder eine E-Mail schreiben.
 
 **Praxis Tammik**  
-Brüdergasse 2  
-53111 Bonn
+<a href="https://www.google.com/maps/place/bruedergasse+2+d-53111+bonn+germany">Brüdergasse 2
+53111 Bonn</a>
 
 **Telefon:** [0228 9085705](tel:+492289085705)  
 **E-Mail:** [Praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
@@ -32,8 +32,8 @@ Eine Online-Terminbuchung bieten wir derzeit nicht an.
 Unsere Praxis befindet sich in zentraler Lage in der Bonner Innenstadt:
 
 **Praxis Tammik**  
-Brüdergasse 2  
-53111 Bonn
+<a href="https://www.google.com/maps/place/bruedergasse+2+d-53111+bonn+germany">Brüdergasse 2  
+53111 Bonn</a>
 
 Die Praxisräume befinden sich im **1. Stock**. Bitte beachten Sie, dass das Gebäude **über keinen Aufzug verfügt** und die Praxis daher leider nicht barrierefrei zugänglich ist.
 

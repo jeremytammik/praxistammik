@@ -77,11 +77,10 @@ Lina Tammik · Kristina Thieser
 ## Kontakt & Terminvereinbarung
 
 **Praxis Tammik**\
-Brüdergasse 2\
-53111 Bonn
+<a href="https://www.google.com/maps/place/bruedergasse+2+d-53111+bonn+germany">Brüdergasse 2 &mdot; 53111 Bonn</a>
 
 Telefon: [0228 9085705](tel:+492289085705)\
-E-Mail: [praxis.tammik@web.de](mailto:Praxis.tammik@web.de)
+E-Mail: [praxis.tammik@web.de](mailto:praxis.tammik@web.de)
 
 [Kontakt & Anfahrt](kontakt.html)
 
