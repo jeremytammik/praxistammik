@@ -34,10 +34,13 @@ class AddressLinks(HTMLParser):
         super().__init__()
         self.current = None
         self.links = []
+        self.in_footer = False
 
     def handle_starttag(self, tag, attrs):
-        if tag == "a":
-            self.current = [dict(attrs).get("href"), "", 0]
+        if tag == "footer":
+            self.in_footer = True
+        elif tag == "a":
+            self.current = [dict(attrs).get("href"), "", 0, self.in_footer]
         elif tag == "br" and self.current is not None:
             self.current[1] += " "
             self.current[2] += 1
@@ -50,9 +53,22 @@ class AddressLinks(HTMLParser):
         if tag == "a" and self.current is not None:
             self.links.append(self.current)
             self.current = None
+        elif tag == "footer":
+            self.in_footer = False
 
 
 url = "https://www.google.com/maps/place/bruedergasse+2+d-53111+bonn+germany"
+for page in Path(sys.argv[1]).glob("*.html"):
+    parser = AddressLinks()
+    parser.feed(page.read_text(encoding="utf-8"))
+    links = [
+        (href, breaks)
+        for href, text, breaks, in_footer in parser.links
+        if in_footer and " ".join(text.split()) == "Brüdergasse 2 · 53111 Bonn"
+    ]
+    if links != [(url, 0)]:
+        sys.exit(f"{page.name}: footer address link is missing or incorrect: {links}")
+
 for filename, expected_count, expected_breaks in (
     ("index.html", 1, 0),
     ("kontakt.html", 2, 1),
@@ -61,8 +77,8 @@ for filename, expected_count, expected_breaks in (
     parser.feed((Path(sys.argv[1]) / filename).read_text(encoding="utf-8"))
     links = [
         (href, breaks)
-        for href, text, breaks in parser.links
-        if " ".join(text.split()) in {"Brüdergasse 2 · 53111 Bonn", "Brüdergasse 2 53111 Bonn"}
+        for href, text, breaks, in_footer in parser.links
+        if not in_footer and " ".join(text.split()) in {"Brüdergasse 2 · 53111 Bonn", "Brüdergasse 2 53111 Bonn"}
     ]
     if links != [(url, expected_breaks)] * expected_count:
         sys.exit(f"{filename}: address links are missing or incorrectly rendered: {links}")
