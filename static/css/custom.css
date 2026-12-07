@@ -482,7 +482,7 @@ html {
 
 @media (max-width: 600px) {
   .home-page {
-    background-size: auto 28rem;
+    background-size: 100% auto;
     background-position: 70% top;
   }
 
@@ -571,6 +571,8 @@ html {
   }
 
   .home-hero {
+    margin-inline: calc(-1 * clamp(1rem, 5vw, 4rem));
+    padding-inline: 0;
     padding-top: 8rem;
   }
 
