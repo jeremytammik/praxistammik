@@ -1,11 +1,13 @@
 # Praxis Tammik website
 
-Web site source code for 
+Source code for the Praxis Tammik web site
+
+- [https://jeremytammik.github.io/praxistammik/](https://jeremytammik.github.io/praxistammik/)
+
+It is a Hugo-generated static site built with Markdown and CSS, 
+intended to replace the official Squarespace-hosted web site
 
 - [https://psychotherapie-tammik.de/](https://psychotherapie-tammik.de/)
-
-The Praxis Tammik web site is a Hugo-generated static site built with 
-Markdown and CSS.
 
 ## Site structure
 
