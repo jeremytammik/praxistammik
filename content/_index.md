@@ -60,7 +60,7 @@ In unserer Praxis arbeiten zwei psychologische Psychotherapeutinnen mit untersch
 
 Lina Tammik · Kristina Thieser
 
-[Unser Team Kennenlernen](team.html)
+[Unser Team kennenlernen](team.html)
 
 {{< /content-section >}}
 

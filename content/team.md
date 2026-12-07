@@ -24,7 +24,7 @@ In unserer Praxis in Bonn arbeiten zwei Psychologische Psychotherapeutinnen mit 
 
 **Psychologische Psychotherapeutin · Verhaltenstherapie**
 
-Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine psychotherapeutische Beziehung aufzubauen und das Vertrauen, das mir entgegen gebracht wird. Wertschätzung und Ressourcenorientierung sind die Grundwerte meiner Arbeitshaltung.
+Ich liebe an meinem Beruf die Arbeit mit den unterschiedlichen Menschen, eine psychotherapeutische Beziehung aufzubauen und das Vertrauen, das mir entgegengebracht wird. Wertschätzung und Ressourcenorientierung sind die Grundwerte meiner Arbeitshaltung.
 
 ### Qualifikationen
 

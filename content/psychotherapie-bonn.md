@@ -19,7 +19,7 @@ Ziel der Psychotherapie ist es, Zusammenhänge besser zu verstehen und individue
 {{< /content-section >}}
 
 {{< content-section background="light" >}}
-# Verhaltens-Therapie – verstehen und verändern
+# Verhaltenstherapie – verstehen und verändern
 
 Wie wir arbeiten
 

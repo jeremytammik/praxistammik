@@ -10,9 +10,9 @@ source: "gruppenpsychotherapie.html"
 
 **Gruppenangebote für Erwachsene**
 
-Für viele Menschen und Problemstellungen ist eine Behandlung in der Gruppe bzw. Kombinatoinsbehandlung mit Gruppen- und Einzeltherapie eine große Bereicherung.
+Für viele Menschen und Problemstellungen ist eine Behandlung in der Gruppe bzw. Kombinationsbehandlung mit Gruppen- und Einzeltherapie eine große Bereicherung.
 
-Psychotherapie in der Gruppe bietet die Möglichkeit, gemeinsam mit anderen an persönlichen Themen zu arbeiten, neue Perspektiven zu entwickeln und Veränderungen im Alltag zu erproben. Im besten Fall lassen sich korrigierende Erfahrungen in Beziehungen machen und soziale Schwierigkeiten überwinden. Verbundenheit und Vertrauen gehören zu den WIrkprinzipien.
+Psychotherapie in der Gruppe bietet die Möglichkeit, gemeinsam mit anderen an persönlichen Themen zu arbeiten, neue Perspektiven zu entwickeln und Veränderungen im Alltag zu erproben. Im besten Fall lassen sich korrigierende Erfahrungen in Beziehungen machen und soziale Schwierigkeiten überwinden. Verbundenheit und Vertrauen gehören zu den Wirkprinzipien.
 
 Aktuell befindet sich eine Gruppe im Aufbau, die regelmäßig donnerstags von 10:10 bis 11:50 stattfinden soll. Hier sind aktuell noch wenige Plätze frei.
 

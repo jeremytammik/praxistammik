@@ -1,12 +1,12 @@
 ---
-title: "ADHS Diagnostik — Psychotherapie Tammik"
+title: "ADHS-Diagnostik — Psychotherapie Tammik"
 description: ""
 source: "adhs-diagnostik.html"
 ---
 
 {{< content-section background="red" >}}
 
-## ADHS Diagnostik für Erwachsene
+## ADHS-Diagnostik für Erwachsene
 
 **Klarheit durch eine sorgfältige und differenzierte Diagnostik**
 
@@ -14,7 +14,7 @@ Eine Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) kann sich auch im E
 
 In unserer Praxis in Bonn bieten wir **ADHS-Diagnostik ausschließlich für Erwachsene** an. Dabei betrachten wir nicht nur aktuelle Beschwerden, sondern beziehen auch die persönliche Entwicklung und mögliche andere Erklärungen für bestehende Schwierigkeiten mit ein.
 
-Ziel der Diagnostik ist eine fundierte Einschätzung und eine nachvollziehbare Rückmeldung zu den Ergebnissen sowie gegebenenfalls weitergehende Thrapie bzw. Beratung zu weiteren Behandlungsmöglichkeiten.
+Ziel der Diagnostik ist eine fundierte Einschätzung und eine nachvollziehbare Rückmeldung zu den Ergebnissen sowie gegebenenfalls weitergehende Therapie bzw. Beratung zu weiteren Behandlungsmöglichkeiten.
 
 {{< /content-section >}}
 
